@@ -1,7 +1,7 @@
 # Effective Studio Project 1: Teenage Mutant Ninja Turtles
 
 
-_Insert company logo here_
+_INSERT COMPANY LOGO HERE_
 
 ## Teenage Mutant Ninja Turtles (TMNT)
 
@@ -31,7 +31,7 @@ Chising Joaquin Lien Cong
 * [insert responsability]
 * Github: [Noche39](https://github.com/Noche39)
 
-_Insert Team Members Photo_
+_INSERT TEAM MEMBERS PHOTO_
 
 ## Section Index
 1 - [Home](https://github.com/eriik1212/Effective/wiki#effective-studio-project-1-teenage-mutant-ninja-turtles)
