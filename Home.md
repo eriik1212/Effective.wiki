@@ -7,4 +7,4 @@ _Insert company logo here_
 
 
 
-![](https://i.kinja-img.com/gawker-media/image/upload/t_original/umdksqwnngna5rrfs5lk.jpg)
+![](https://i.kinja-img.com/gawker-media/image/upload/t_original/umdksqwnngna5rrfs5lk.jpg) ![](https://i.ytimg.com/vi/9vXVkDbzUI0/maxresdefault.jpg)
