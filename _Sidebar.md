@@ -1,0 +1,1 @@
+# 1 - [Home](https://github.com/eriik1212/Effective/wiki#effective-studio-project-1-teenage-mutant-ninja-turtles)
