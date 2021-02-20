@@ -11,23 +11,23 @@ _Insert company logo here_
 
 
 ## Team Members
-_Erik Martín Garzón_
+Erik Martín Garzón
 * [insert responsability]
 * Github: [Eriik1212](https://github.com/eriik1212)
 
-_David Boces Obis_
+David Boces Obis
 * [insert responsability]
 * Github: [VoZeS](https://github.com/VoZeS)
 
-_Jan Carbonell Muñoz_
+Jan Carbonell Muñoz
 * [Insert responsability]
 * Github: [JCarbonell01](https://github.com/JCarbonell01)
 
-_Juan de Dios García Salguero_
+Juan de Dios García Salguero
 * [insert responsability]
 * Github: [Jedtra](https://github.com/Jedtra) 
 
-_Chising Joaquin Lien Cong_
+Chising Joaquin Lien Cong
 * [insert responsability]
 * Github: [Noche39](https://github.com/Noche39)
 
