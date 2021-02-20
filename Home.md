@@ -9,5 +9,27 @@ _Insert company logo here_
 
 ![](https://i.kinja-img.com/gawker-media/image/upload/t_original/umdksqwnngna5rrfs5lk.jpg)
 
+
+## Team Members
+Erik Martín Garzón
+* [insert responsability]
+* Github: [Eriik1212](https://github.com/eriik1212)
+
+David Boces Obis
+* [insert responsability]
+* Github: [VoZeS](https://github.com/VoZeS)
+
+Jan Carbonell Muñoz
+* [Insert responsability]
+* Github: [JCarbonell01](https://github.com/JCarbonell01)
+
+Juan de Dios García Salguero
+* [insert responsability]
+* Github: [Jedtra](https://github.com/Jedtra) 
+
+Chising Joaquin Lien Cong
+* [insert responsability]
+* Github: [Noche39](https://github.com/Noche39)
+
 ## Section Index
 1 - [Home](https://github.com/eriik1212/Effective/wiki#effective-studio-project-1-teenage-mutant-ninja-turtles)
