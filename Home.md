@@ -1,6 +1,6 @@
-# Effective Studios Project 1: Teenage Mutant Ninja Turtles
+# Effective Studio Project 1: Teenage Mutant Ninja Turtles
 
-## Effective Studios
+## Effective Studio
 _INSERT COMPANY LOGO HERE_
 
 ## Teenage Mutant Ninja Turtles (TMNT)
