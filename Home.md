@@ -1,2 +1,2 @@
 # Effective Studio Project 1: Teenage Mutant Ninja Turtles
-!https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.kotaku.com.au%2F2019%2F12%2Fteenage-mutant-ninja-turtles-was-arcade-co-op-action-at-its-finest%2F&psig=AOvVaw3I53eYGqxq8DMkLkCqnGji&ust=1613936386873000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjAwN6b-e4CFQAAAAAdAAAAABAe
+!https://i.kinja-img.com/gawker-media/image/upload/t_original/umdksqwnngna5rrfs5lk.jpg
