@@ -31,7 +31,7 @@ Chising Joaquin Lien Cong
 * [insert responsability]
 * Github: [Noche39](https://github.com/Noche39)
 
-_INSERT TEAM MEMBERS PHOTO_
+_INSERT TEAM MEMBER'S PHOTO_
 
 ## Section Index
 1 - [Home](https://github.com/eriik1212/Effective/wiki#effective-studio-project-1-teenage-mutant-ninja-turtles)
