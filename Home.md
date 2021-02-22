@@ -37,5 +37,5 @@ Chising Joaquin Lien Cong
 
 _INSERT TEAM MEMBER'S PHOTO_
 
-## Section Index
+## Index
 1 - [Home](https://github.com/eriik1212/Effective/wiki#effective-studio-project-1-teenage-mutant-ninja-turtles)
