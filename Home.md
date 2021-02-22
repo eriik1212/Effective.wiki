@@ -4,7 +4,7 @@
 _INSERT COMPANY LOGO HERE_
 
 ## Teenage Mutant Ninja Turtles (TMNT)
-Teenage Mutant Ninja Turtles, realised in 1989, is a [Beat 'em Up](https://www.mobygames.com/game-group/genre-beat-em-up-brawler) videogame based on the first TMNT animated series that began in 1987. The game was developed by [Konami](https://www.konami.com/en/) for the arcade machines of that time. 
+Teenage Mutant Ninja Turtles, released in 1989, is a [Beat 'em Up](https://www.mobygames.com/game-group/genre-beat-em-up-brawler) videogame based on the first TMNT animated series that began in 1987. The game was developed by [Konami](https://www.konami.com/en/) for the arcade machines of that time. 
 
 The objective of the game is saving April O'Neil and Splinter, two iconic characters of the serie, and defeat the evil Shredder. To do that, the player has to pass through different levels and overthrow an iconic boss at the end of each level. 
 
