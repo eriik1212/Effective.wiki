@@ -39,3 +39,4 @@ _INSERT TEAM MEMBER'S PHOTO_
 
 ## Index
 1 - [Home](https://github.com/eriik1212/Effective/wiki#effective-studio-project-1-teenage-mutant-ninja-turtles)
+2 - [General Analysis](https://github.com/eriik1212/Effective/wiki/General-Analysis)
