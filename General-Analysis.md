@@ -1,7 +1,7 @@
-## Genre
+# Genre
 _INSERT EXPLANATION_
 
-## Similar Games
+# Similar Games
 
 * **[Double Dragon](https://www.igdb.com/games/double-dragon) (1987)** is a Beat 'em Up arcade game with an Horizontal Scroll Interface System developed by [Technos Japan](https://www.igdb.com/companies/technos-japan). In this game (that can be played by two people simultaneously), players have to fight against hordes of enemies and move forward into different levels until reach the final boss in order to save a kidnapped girl. The variety of the enemies was small, but these can bring different weapons which can be used by players when beat them, fact that makes the gameplay more attractive.
 
@@ -11,11 +11,11 @@ _INSERT EXPLANATION_
 
 ![Final Fight screenshot](https://i.redd.it/7mbxweto7xb11.jpg)
 
-## Market Positioning
+# Market Positioning
 _INSERT EXPLANATION_
 
-## Technical Profile
+# Technical Profile
 _INSERT EXPLANATION_
 
-## History
+# History
 _INSERT EXPLANATION_
