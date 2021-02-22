@@ -3,7 +3,13 @@ _INSERT EXPLANATION_
 
 ## Similar Games
 
-* **[Double Dragon](https://www.igdb.com/games/double-dragon) (1987)**
+* **[Double Dragon](https://www.igdb.com/games/double-dragon) (1987)** is a Beat 'em Up arcade game with an Horizontal Scroll Interface System developed by [Technos Japan](https://www.igdb.com/companies/technos-japan). In this game (that can be played by two people simultaneously), players have to fight against hordes of enemies and move forward into different levels until reach the final boss in order to save a kidnapped girl. The variety of the enemies was small, but these can bring different weapons which can be used by players when beat them, fact that makes the gameplay more attractive.
+
+![Double Dragon screenshot](https://44.media.tumblr.com/0fdb3e3568eb61c078bd4f7c594f1d76/tumblr_inline_pam9j3NrKl1t64hyk_250.gif)
+
+* **[Final Fight](https://www.igdb.com/games/final-fight) (1989)** is a side scrolling Beat 'em Up arcade videogame produced by [Capcom](https://www.igdb.com/companies/capcom). This game has individual and multiplayer modes (two people maximum). Players have to pass through different levels beating all enemies and defeat the bosses that appear at the end of every round. The game allow players to smash some of the elements that appear on the scene and grab weapons such as pipes, knives and swords.
+
+![Final Fight screenshot](https://i.redd.it/7mbxweto7xb11.jpg)
 
 ## Technical Profile
 _INSERT EXPLANATION_
