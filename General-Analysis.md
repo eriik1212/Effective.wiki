@@ -2,10 +2,8 @@
 _INSERT EXPLANATION_
 
 ## Similar Games
-_INSERT EXPLANATION_
 
-## Market Positioning
-_INSERT EXPLANATION_
+* **[Double Dragon](https://www.igdb.com/games/double-dragon) (1987)**
 
 ## Technical Profile
 _INSERT EXPLANATION_
