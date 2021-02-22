@@ -8,7 +8,7 @@ Teenage Mutant Ninja Turtles, released in 1989, is a [Beat 'em Up](https://www.m
 
 The objective of the game is saving April O'Neil and Splinter, two iconic characters of the serie, and defeat the evil Shredder. To do that, the player has to pass through different levels and overthrow an iconic boss at the end of each level. 
 
-The gameplay mechanics are simple: an Horizontal Scrolling Interface System combined with an intuitive control which allow the player to have a complete _Movement (Up, Down, Left, Right)_ and has two action buttons (_Jump_ and _Attack_). TMNT is a 2D videogame, but due to the complete movement system and the background design, the game generates a false sentation of 3D.
+The gameplay mechanics are simple: an Horizontal Scrolling Interface System combined with intuitive controls that allow the player to have a complete _Movement (Up, Down, Left, Right)_ and have two action buttons (_Jump_ and _Attack_). TMNT is a 2D videogame, but due to the complete movement system and the background design, the game generates a false sentation of 3D.
 
 
 ![TMNT screenshot](https://i.kinja-img.com/gawker-media/image/upload/t_original/umdksqwnngna5rrfs5lk.jpg)
