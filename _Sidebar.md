@@ -4,4 +4,4 @@
 ### 4 - [User Interface (UI)](https://github.com/eriik1212/Effective/wiki/User-Interface-(UI))
 ### 5 - [Audio](https://github.com/eriik1212/Effective/wiki/Audio)
 ### 6 - [Art](https://github.com/eriik1212/Effective/wiki/Art)
-### 7 - [External Links]()
+### 7 - [External Links](https://github.com/eriik1212/Effective/wiki/External-Links)
