@@ -19,6 +19,7 @@ _INSERT EXPLANATION_
 
 # History
 Teenage Mutant Ninja Turtles is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ cartoon of 1987.
+
 ![Konami logo](https://i.pinimg.com/originals/35/5c/41/355c41387b0d5144ec039a3bbcd5e814.png)
 
 Konami was founded in 1969 as a jukebox reparing company.
