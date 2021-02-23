@@ -13,7 +13,7 @@ The objective of the game is saving April O'Neil and Splinter, two iconic charac
 The gameplay mechanics are simple: an Horizontal Scrolling Interface System combined with intuitive controls that allow the player to have a complete _Movement (Up, Down, Left, Right)_ and have two action buttons (_Jump_ and _Attack_). TMNT is a 2D videogame, but due to the complete movement system and the background design, the game generates a false sentation of 3D.
 
 
-![TMNT screenshot](https://i.kinja-img.com/gawker-media/image/upload/t_original/umdksqwnngna5rrfs5lk.jpg)
+![TMNT screenshot](https://s2.dmcdn.net/v/DguBL1MmxYVtJWOU9/x1080)
 
 
 ## Team Members
