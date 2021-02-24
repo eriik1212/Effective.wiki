@@ -19,16 +19,12 @@ _Final Fight in-game footage_
 # Technical Profile
 TMNT was firstly released as an arcade game, so it had his own machine version on that time. It used a 68000 running at 8 MHz for a CPU, along with a Z80 running at 3.58 MHz. Used 5 different sound chips, they are 1 YM2151 running at 3.58 MHz, an 007232 chip, a uPD7759 at 0.64 MHz, analog sound samples and a custom chip.
 
-![](https://cdn.discordapp.com/attachments/813016129911259146/814221779064455258/0eafc8b2cfb09f07c8c14b40d4b20c46.png)
-
-_Teenage Mutant Ninja Turtles arcade machine inside an arcade's club_
-
-# History
-Teenage Mutant Ninja Turtles (TMNT) is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ animated series of 1987. It's first version was released for arcade machines in 1989, but a year later (1990) another version of the game was released. This new version was developed as a [Nintendo Entretainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) (NES) videogame, for those who wants to play TMNT at home. This new version was named _Teenage Mutant Ninja Turtles II: The Arcade Game_ to distinguish this new game from the previous version _Teenage Mutant Ninja Turtles_ .
-
 ![](https://www.joystixgames.com/wp-content/uploads/2016/10/Teenage-Mutant-Ninja-Turtles-arcade-game-at-Joystix.jpg)
 
 _Teenage Mutant Ninja Turtles arcade cabinet_
+
+# History
+Teenage Mutant Ninja Turtles (TMNT) is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ animated series of 1987. It's first version was released for arcade machines in 1989, but a year later (1990) another version of the game was released. This new version was developed as a [Nintendo Entretainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) (NES) videogame, for those who wants to play TMNT at home. This new version was named _Teenage Mutant Ninja Turtles II: The Arcade Game_ to distinguish this new game from the previous version _Teenage Mutant Ninja Turtles_ .
 
 The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukebox reparing company. They first arcade videogame was released in 1978, after that, they began exporting his products to United States. Actually Konami released 432 different machines under this trade name, and it is populary known because the release of some titles like [_Castlevania_](https://en.wikipedia.org/wiki/Castlevania), [_Silent Hill_](https://en.wikipedia.org/wiki/Silent_Hill) or [_Metal Gear_](https://en.wikipedia.org/wiki/Metal_Gear) series. 
 
