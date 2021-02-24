@@ -18,7 +18,8 @@ _INSERT EXPLANATION_
 # History
 Teenage Mutant Ninja Turtles (TMNT) is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ animated series of 1987. It's first version was released for arcade machines in 1989, but a year later (1990) another version of the game was released. This new version was developed as a [Nintendo Entretainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) (NES) videogame, for those who wants to play TMNT at home. This new version was named _Teenage Mutant Ninja Turtles II: The Arcade Game_ to distinguish this new game from the previous version _Teenage Mutant Ninja Turtles_ .
 
-![](https://images-na.ssl-images-amazon.com/images/I/61eRdhS1tyL._AC_SL1070_.jpg)
+![](https://www.joystixgames.com/wp-content/uploads/2016/10/Teenage-Mutant-Ninja-Turtles-arcade-game-at-Joystix.jpg)
 
-_Teenage Mutant Ninja Turtles arcade cabinet
+_Teenage Mutant Ninja Turtles arcade cabinet_
+
 The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukebox reparing company.
