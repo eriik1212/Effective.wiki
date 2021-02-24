@@ -1,7 +1,10 @@
 # Narrative Structure
-We put ourselves in the shoes of the ninja turtles and we find out that the channel 6 reporter April O'Neil has been kidnapped, our mission will be to rescue her by defeating numerous enemies.
+The ninja turtles learn that Channel 6 reporter April O'Neil and Splinter have been abducted by Shredder.
+The mission is simple, rescue April O'Neil and Splinter and defeat the evil Shredder and his allies. 
 
 ![](https://i.pinimg.com/originals/03/15/b1/0315b1435d1f7a73e1c71c142444aa72.jpg)
+
+_Teenage Mutant Ninja Turtles arcade cabinet._
 
 # Level Analysis
 _INSERT CONTENT HERE_
@@ -14,6 +17,7 @@ _INSERT CONTENT HERE_
 
 ![](https://d1phco5nl3d92c.cloudfront.net/2016/06/29171237/Tortugas-Ninja.jpg)
 
+_In-game photo when you pass the level._
 
 -With a joystick for movement, a jump button and another button to attack.
 
