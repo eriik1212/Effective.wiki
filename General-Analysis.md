@@ -8,12 +8,20 @@ Teenage Mutant Ninja Turtles, is a Beat 'em Up game, also known as Brawlers, thi
 
 ![Double Dragon screenshot](https://44.media.tumblr.com/0fdb3e3568eb61c078bd4f7c594f1d76/tumblr_inline_pam9j3NrKl1t64hyk_250.gif)
 
+_Double Dragon in-game footage_
+
 * **[Final Fight](https://www.igdb.com/games/final-fight) (1989)** is a side scrolling Beat 'em Up arcade videogame produced by [Capcom](https://www.igdb.com/companies/capcom). This game has individual and multiplayer modes (two people maximum). Players have to pass through different levels beating all enemies and defeat the bosses that appear at the end of every round. The game allow players to smash some of the elements that appear on the scene and grab weapons such as pipes, knives and swords.
 
 ![Final Fight screenshot](https://i.redd.it/7mbxweto7xb11.jpg)
 
+_Final Fight in-game footage_
+
 # Technical Profile
-_INSERT EXPLANATION_
+TMNT was firstly released as an arcade game, so it had his own machine version on that time. It used a 68000 running at 8 MHz for a CPU, along with a Z80 running at 3.58 MHz. Used 5 different sound chips, they are 1 YM2151 running at 3.58 MHz, an 007232 chip, a uPD7759 at 0.64 MHz, analog sound samples and a custom chip.
+
+![](https://cdn.discordapp.com/attachments/813016129911259146/814221779064455258/0eafc8b2cfb09f07c8c14b40d4b20c46.png)
+
+_Teenage Mutant Ninja Turtles arcade machine inside an arcade's club_
 
 # History
 Teenage Mutant Ninja Turtles (TMNT) is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ animated series of 1987. It's first version was released for arcade machines in 1989, but a year later (1990) another version of the game was released. This new version was developed as a [Nintendo Entretainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) (NES) videogame, for those who wants to play TMNT at home. This new version was named _Teenage Mutant Ninja Turtles II: The Arcade Game_ to distinguish this new game from the previous version _Teenage Mutant Ninja Turtles_ .
@@ -23,3 +31,5 @@ Teenage Mutant Ninja Turtles (TMNT) is an arcade game released by [Konami](https
 _Teenage Mutant Ninja Turtles arcade cabinet_
 
 The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukebox reparing company. They first arcade videogame was released in 1978, after that, they began exporting his products to United States. Actually Konami released 432 different machines under this trade name, and it is populary known because the release of some titles like [_Castlevania_](https://en.wikipedia.org/wiki/Castlevania), [_Silent Hill_](https://en.wikipedia.org/wiki/Silent_Hill) or [_Metal Gear_](https://en.wikipedia.org/wiki/Metal_Gear) series. 
+
+![](https://i.blogs.es/8e523a/konami/450_1000.png)
