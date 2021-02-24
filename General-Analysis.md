@@ -33,3 +33,5 @@ _Teenage Mutant Ninja Turtles arcade cabinet_
 The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukebox reparing company. They first arcade videogame was released in 1978, after that, they began exporting his products to United States. Actually Konami released 432 different machines under this trade name, and it is populary known because the release of some titles like [_Castlevania_](https://en.wikipedia.org/wiki/Castlevania), [_Silent Hill_](https://en.wikipedia.org/wiki/Silent_Hill) or [_Metal Gear_](https://en.wikipedia.org/wiki/Metal_Gear) series. 
 
 ![](https://i.blogs.es/8e523a/konami/450_1000.png)
+
+_Konami's logo_
