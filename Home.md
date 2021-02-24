@@ -4,7 +4,7 @@
 
 ![Studio Logo](https://i.ibb.co/xqHL2PH/logo-4.png)
 
-_Studio logo_
+_Effective Studio's logo_
 ## Teenage Mutant Ninja Turtles (TMNT)
 Teenage Mutant Ninja Turtles, released in 1989, is a [Beat 'em Up](https://www.mobygames.com/game-group/genre-beat-em-up-brawler) videogame based on the first TMNT animated series that began in 1987. The game was developed by [Konami](https://www.konami.com/en/) for the arcade machines of that time. 
 
