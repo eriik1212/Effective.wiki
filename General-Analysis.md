@@ -19,7 +19,7 @@ _INSERT EXPLANATION_
 _INSERT EXPLANATION_
 
 # History
-Teenage Mutant Ninja Turtles is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ animated series of 1987. It's first version was released for arcade machines in 1989, but a year later (1990) another version of the game was released. This new version was developed as a [Nintendo Entretainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) (NES) videogame, for those who wants to play TMNT at home. This new version was named Teenage Mutant Ninja Turtles II: The Arcade Game to distinguish this new game for the previous version _Teenage Mutant Ninja Turtles_ .
+Teenage Mutant Ninja Turtles is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ animated series of 1987. It's first version was released for arcade machines in 1989, but a year later (1990) another version of the game was released. This new version was developed as a [Nintendo Entretainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) (NES) videogame, for those who wants to play TMNT at home. This new version was named Teenage Mutant Ninja Turtles II: The Arcade Game to distinguish this new game from the previous version _Teenage Mutant Ninja Turtles_ .
 
 
 Konami was founded in 1969 as a jukebox reparing company.
