@@ -12,9 +12,6 @@ Teenage Mutant Ninja Turtles, is a Beat 'em Up game, also known as Brawlers, thi
 
 ![Final Fight screenshot](https://i.redd.it/7mbxweto7xb11.jpg)
 
-# Market Positioning
-_INSERT EXPLANATION_
-
 # Technical Profile
 _INSERT EXPLANATION_
 
