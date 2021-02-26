@@ -46,7 +46,7 @@ In the last scene of the level, enemies get a bit stronger and start using diffe
 shotgun and a couple of white enemies are using katanas.
 
 # Controls
-### In arcade machines we have the following controls: 
+### In arcade machines it has the following controls: 
 
 * A joystick for movement, a jumping button and another one to attack.
 
