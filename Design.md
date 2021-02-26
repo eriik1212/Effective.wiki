@@ -4,7 +4,7 @@ The mission is simple: **rescue** April O'Neil and Splinter and **defeat** the e
 
 ![](https://i.pinimg.com/originals/03/15/b1/0315b1435d1f7a73e1c71c142444aa72.jpg)
 
-_TMNT game scene_
+_TMNT in-game footage_
 
 # Gameplay
 In this game, the player can play as one of the four Ninja Turtles ([Donatello](https://tmnt2012series.fandom.com/wiki/Donatello), [Raphael](https://tmnt2012series.fandom.com/wiki/Raphael), [Michelangelo](https://tmnt2012series.fandom.com/wiki/Michelangelo) and [Leonardo](https://tmnt2012series.fandom.com/wiki/Leonardo)) and has to pass through different levels to reach the objective and defeat the final boss. To achieve this objective, the player will have to beat all enemies that interpose in the way. It can be done by direct attacks, by smashing them into the wall or by kicking random props of the level to hit them.
