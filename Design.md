@@ -23,7 +23,9 @@ In the original 4-player arcade game, it can be played up to four players simult
 
 The player is not able to shoot any gun during the entire game: all player attacks are hand to hand (only the enemies can shoot). Moreover, the player cannot cover himself. To avoid enemies hits, the player has two options: move through the map or jump above them.
 
-![](https://samhainsgrim.files.wordpress.com/2020/04/img_1185.jpg?w=640)
+![](https://i.ytimg.com/vi/3HZYgVB2bAw/hqdefault.jpg)
+
+_Leonardo (blue), Donatello (purple), Michelangelo (orange) and Raphael (red) and their respective colors_
 
 # Level Analysis
 In the first level of the game (the one we want to replicate) there are 4 type of little enemies and a final boss.
