@@ -12,7 +12,7 @@ In this game, the player can play as one of the four Ninja Turtles ([Donatello](
 ## Movement
 This arcade game is a 2D game that visually seems like a 3D one. For this reason, both, players and enemies, are able to move and jump to all directions (Up, Down, Left and Right). Nevertheless, neither players nor enemies are able to sprint (there is only one speed level) and all movement is foot-in-the-ground for the players --except one special scene in the 3rd level, where players and some enemies move along the scene with skateboards--. 
 
-For the enemies, they are not always in the ground. It depends on the type of them: they can just walk, ride on planes or drive motorbikes and cars to run over the player.
+The enemies are not always in the ground. It depends on the type of them: they can just walk, ride on planes or drive motorbikes and cars to run over the player.
 
 ![](https://lh3.googleusercontent.com/proxy/iUKJ5dvGsO1iCre2WiWioWT6awrC09WAy5zmP-GDp85zL0O-BCUlSXFXoCcGKvK8CwEGVQmxl8jBpTjsBPrlIA78QtA-Wfg4dYrxzA)
 
