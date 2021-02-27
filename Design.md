@@ -7,10 +7,28 @@ The mission is simple: **rescue** April O'Neil and Splinter and **defeat** the e
 _TMNT in-game footage_
 
 # Gameplay
-In this game, the player can play as one of the four Ninja Turtles ([Donatello](https://tmnt2012series.fandom.com/wiki/Donatello), [Raphael](https://tmnt2012series.fandom.com/wiki/Raphael), [Michelangelo](https://tmnt2012series.fandom.com/wiki/Michelangelo) and [Leonardo](https://tmnt2012series.fandom.com/wiki/Leonardo)) and has to pass through different levels to reach the objective and defeat the final boss. To achieve this objective, the player will have to beat all enemies that interpose in the way. It can be done by direct attacks, by smashing them into the wall or by kicking random props of the level to hit them.
+In this game, the player can play as one of the four Ninja Turtles ([Donatello](https://tmnt2012series.fandom.com/wiki/Donatello), [Raphael](https://tmnt2012series.fandom.com/wiki/Raphael), [Michelangelo](https://tmnt2012series.fandom.com/wiki/Michelangelo) and [Leonardo](https://tmnt2012series.fandom.com/wiki/Leonardo)) and has to pass through 5 different side-scrolling levels to reach the objective and defeat the final boss. To achieve this objective, the player will have to beat all enemies that interpose in the way. It can only be done by direct hand to hand attacks, by smashing them into the walls or by kicking random props of the level to hit them.
 
 ## Movement
-This arcade game is a 2D game that visually seems like a 3D one. For this reason, both players and enemies are able to move and jump to all directions (Up, Down, Left and Right). Nevertheless, neither players nor enemies are able to sprint: there is only one speed level.
+This arcade game is a 2D game that visually seems like a 3D one. For this reason, both, players and enemies, are able to move and jump to all directions (Up, Down, Left and Right). Nevertheless, neither players nor enemies are able to sprint (there is only one speed level) and all movement is foot-in-the-ground for the players --except one special scene in the 3rd level, where players and some enemies move along the scene with skateboards--. 
+
+For the enemies, they are not always in the ground. It depends on the type of them: they can just walk, ride on planes or drive motorbikes and cars to run over the player.
+
+![](https://lh3.googleusercontent.com/proxy/iUKJ5dvGsO1iCre2WiWioWT6awrC09WAy5zmP-GDp85zL0O-BCUlSXFXoCcGKvK8CwEGVQmxl8jBpTjsBPrlIA78QtA-Wfg4dYrxzA)
+
+_Foot-in-the-ground movement_
+
+![](https://cs11.pikabu.ru/post_img/2019/04/01/6/1554111837171983264.png)
+
+_Donatello on a skateboard and enemies riding on planes_
+
+![](http://www.hardcoregaming101.net/tmnt/tmnt_files/tmnt-ac-6.png)
+
+_Enemies driving motorbikes_
+
+![](https://s.uvlist.net/70837/screenshot/Teenage%20Mutant%20Ninja%20Turtles%20(Arcade).jpg)
+
+_Enemies driving cars_
 
 ## Player Characters
 In the original 4-player arcade game, it can be played up to four players simultaneously. Depending on the player's character choice, the game expirience change (due to the different Ninja habilities):
@@ -21,11 +39,48 @@ In the original 4-player arcade game, it can be played up to four players simult
 
 **Leonardo:** Has balanced speed and range attacks.
 
-The player is not able to shoot any gun during the entire game: all player attacks are hand to hand (only the enemies can shoot). Moreover, the player cannot cover himself. To avoid enemies hits, the player has two options: move through the map or jump above them.
+The player is not able to shoot any gun or throw any weapon to the enemies during the entire game: all player attacks are hand to hand (only the enemies can shoot or throw weapons to attack us). Moreover, the player cannot cover himself. To avoid enemies hits, the player has two options: move through the map or jump above them.
 
 ![](https://i.ytimg.com/vi/3HZYgVB2bAw/hqdefault.jpg)
 
 _Leonardo (blue), Donatello (purple), Michelangelo (orange) and Raphael (red) and their respective colors_
+
+## Non-Player Characters
+### Enemies
+* **Foot Soldiers:** These are distinguish by the color of their clothes.
+
+  * _Purple_ – Unarmed (first stage) or equippied with spears (rest of stages).
+
+  * _Orange_ - Unarmed (first stage) or equippied with guns (rest of stages).
+
+  * _Pink_ – Equippied with a mallet or guns.
+
+  * _White_ – Equippied with swords or daggers.
+
+  * _Yellow_ - Equippied with some form of boomerang, or bombs.
+
+* **Mousers:** These robots are able to break walls and floors to surprise the player and have the ability to latch onto the player's arm, forcing them to shake it off.
+
+* **Roadkill Rodneys:** These are robots that have a tentacle that is able to electrocute and paralize the player.
+
+* **Tubular Transports:** These air enemies are like mosquitos with laser guns to attack the players.
+
+### Bosses
+* **Rocksteady:** First boss off the arcade game. It can shoot and kick the player. This enemy also appears in the second bossfight helping **Bebop**.
+
+* **Bebop:** Second boss equippied with a Ray-Gun. It can shoot and punch the player.
+
+* **Granitor:** Third boss equippied with a flame-thrower. It can burn and punch the player. It also jumps and produces a shake in the ground that paralizes the player.
+
+* **Traag:** The first boss of the final stage. It can shoot with a submachine gun and punch the player.
+
+* **Krang:** The second boss of the final stage, appearing after defeating **Traag**. It shoot laser rays from its eyes and can kick the players.
+
+* **Oroku Saki:** He is the final boss, appearing after deafeating **Krang**. He can make clones of himself and attacks with a sword and lightning bolts from a device.
+
+## Props
+
+## Health & Score
 
 # Level Analysis
 In the first level of the game (the one we want to replicate) there are 4 type of little enemies and a final boss.
