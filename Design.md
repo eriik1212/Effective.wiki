@@ -39,7 +39,7 @@ In the original 4-player arcade game, it can be played up to four players simult
 
 **Leonardo:** Has balanced speed and range attacks.
 
-The player is not able to shoot any gun or throw any weapon to the enemies during the entire game: all player attacks are hand to hand (only the enemies can shoot or throw weapons to attack us). Moreover, the player cannot cover himself. To avoid enemies hits, the player has two options: move through the map or jump above them.
+The player is not able to shoot any gun or throw any weapon to the enemies during the entire game: all player attacks are hand to hand (only the enemies can shoot or throw weapons to attack the player). Moreover, the player cannot cover himself. To avoid enemies hits, the player has two options: move through the map or jump above them.
 
 ![](https://i.ytimg.com/vi/3HZYgVB2bAw/hqdefault.jpg)
 
