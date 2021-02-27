@@ -43,7 +43,7 @@ The player is not able to shoot any gun or throw any weapon to the enemies durin
 
 ![](https://i.ytimg.com/vi/3HZYgVB2bAw/hqdefault.jpg)
 
-_Leonardo (blue), Donatello (purple), Michelangelo (orange) and Raphael (red) and their respective colors_
+_Leonardo (blue), Donatello (purple), Michelangelo (orange) and Raphael (red)_
 
 ## Non-Player Characters
 ### Enemies
@@ -55,7 +55,7 @@ _Leonardo (blue), Donatello (purple), Michelangelo (orange) and Raphael (red) an
 
   * _Pink_ – Equippied with a mallet or guns.
 
-  * _White_ – Equippied with swords or daggers.
+  * _White_ – Equippied with kattanas or daggers.
 
   * _Yellow_ - Equippied with some form of boomerang, or bombs.
 
@@ -87,13 +87,13 @@ In the first level of the game (the one we want to replicate) there are 4 type o
 
 The player can distguish them by the color of his clothes:
 
-**Purple enemy:** Enemy who only atacks the player with melee atacks (without any weapons), those are the most common enemyes in the level.
+**Purple Soldier:** Enemy who only atacks the player with melee atacks (without any weapons), those are the most common enemyes in the level.
 
-**White enemy:** Enemy who atacks the player throwing explosive items (they look like dynamite), throwing knives, and with melee atacks.
+**White Soldier:** Enemy who atacks the player throwing explosive items (they look like dynamite), throwing knives, and with melee atacks.
 
-**Orange enemy:** This enemy attacks the player using mostly melee atacks but can also throw shurikens from far away.
+**Orange Soldier:** This enemy attacks the player using mostly melee atacks but can also throw shurikens from far away.
 
-**Robot enemy:** This is the most strong little enemyof the level. It has a lot of health and two different atacks, it can shoot with
+**Roadkill Rodneys:** This is the strongest little enemy of the level. It has a lot of health and two different atacks, it can shoot with
 a laser gun or it can hit the player with an electric whip, generating paralysis and getting the life of the player down.
 
 
@@ -101,7 +101,7 @@ In the last scene of the level, enemies get a bit stronger and start using diffe
 shotgun and a couple of white enemies are using katanas.
 
 # Controls
-### In arcade machines it has the following controls: 
+### In arcade machines, TMNT has the following controls: 
 
 * A joystick for movement, a jumping button and another one to attack.
 
