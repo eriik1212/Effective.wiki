@@ -7,20 +7,20 @@ The mission is simple: **rescue** April O'Neil and Splinter and **defeat** the e
 _TMNT in-game footage_
 
 # Gameplay
-In this game, the player can play as one of the four Ninja Turtles ([Donatello](https://tmnt2012series.fandom.com/wiki/Donatello), [Raphael](https://tmnt2012series.fandom.com/wiki/Raphael), [Michelangelo](https://tmnt2012series.fandom.com/wiki/Michelangelo) and [Leonardo](https://tmnt2012series.fandom.com/wiki/Leonardo)) and has to pass through 5 different side-scrolling levels to reach the objective and defeat the final boss. To achieve this objective, the player will have to beat all enemies that interpose in the way. It can only be done by direct hand to hand attacks, by smashing them into the walls or by kicking random props of the level to hit them.
+In this game, the player can play as one of the four Ninja Turtles ([Leonardo](https://tmnt2012series.fandom.com/wiki/Leonardo), [Donatello](https://tmnt2012series.fandom.com/wiki/Donatello), [Michelangelo](https://tmnt2012series.fandom.com/wiki/Michelangelo) and [Raphael](https://tmnt2012series.fandom.com/wiki/Raphael)) and has to pass through 5 different side-scrolling levels to reach the objective and defeat the final boss. To achieve this objective, the player will have to beat all enemies that interpose in the way. It can only be done by direct hand to hand attacks, by smashing them into the walls or by kicking random props of the level to hit them.
 
 ## Movement
 This arcade game is a 2D game that visually seems like a 3D one. For this reason, both, players and enemies, are able to move and jump to all directions (Up, Down, Left and Right). Nevertheless, neither players nor enemies are able to sprint (there is only one speed level) and all movement is foot-in-the-ground for the players --except one special scene in the 3rd level, where players and some enemies move along the scene with skateboards--. 
 
 The enemies are not always in the ground. It depends on the type of them: they can just walk, ride on planes or drive motorbikes and cars to run over the player.
 
-![](https://lh3.googleusercontent.com/proxy/iUKJ5dvGsO1iCre2WiWioWT6awrC09WAy5zmP-GDp85zL0O-BCUlSXFXoCcGKvK8CwEGVQmxl8jBpTjsBPrlIA78QtA-Wfg4dYrxzA)
+![](https://media.comicbook.com/2018/02/tmnt-2-1080692.jpeg)
 
 _Foot-in-the-ground movement_
 
 ![](https://cs11.pikabu.ru/post_img/2019/04/01/6/1554111837171983264.png)
 
-_Donatello on a skateboard and enemies riding on planes_
+_Leonardo on a skateboard and enemies riding on planes_
 
 ![](http://www.hardcoregaming101.net/tmnt/tmnt_files/tmnt-ac-6.png)
 
@@ -31,13 +31,13 @@ _Enemies driving motorbikes_
 _Enemies driving cars_
 
 ## Player Characters
-In the original 4-player arcade game, it can be played up to four players simultaneously. Depending on the player's character choice, the game expirience change (due to the different Ninja habilities):
+In the original 4-player arcade game, it can be played up to four players simultaneously. Depending on the player's character choice, the game expirience change due to the different Ninja habilities:
+
+**Leonardo:** Has balanced speed and range attacks.
 
 **Donatello:** Has slower attacks, but longer range.
 
-**Raphael and Michelangelo:** Have faster attacks, but shorter range.
-
-**Leonardo:** Has balanced speed and range attacks.
+**Michelangelo and Raphael:** Have faster attacks, but shorter range.
 
 The player is not able to shoot any gun or throw any weapon to the enemies during the entire game: all player attacks are hand to hand (only the enemies can shoot or throw weapons to attack the player). Moreover, the player cannot cover himself. To avoid enemies hits, the player has two options: move through the map or jump above them.
 
@@ -78,16 +78,19 @@ _Leonardo (blue), Donatello (purple), Michelangelo (orange) and Raphael (red)_
 
 * **Oroku Saki:** He is the final boss, appearing after deafeating **Krang**. He can make clones of himself and attacks with a sword and lightning bolts from a device.
 
-## Props
+## Props, Health & Score
+There are no object that players could pick up and use as weapons. Even so, there are some interactive props around the player that can be used to hit the enemies, such as parking meters and fire hydrants. Furthermore, there can appear some pizza slices through the level. These pizza slices act as a healers, giving back the health that has been taken from the player previously. However, that kind of props and health items do not appear until the second stage. 
 
-## Health & Score
+To alert players, some enemies can suddenly appear in front of them by breaking doors and elevators. In addition, there are some in-game "events" in order to surprise the player, such as a group of heavy balls falling from stairs and passing through the map. If any of these balls hit the player, he will receive some damage.
+
+Above the remaining health of each player there is the score of each one. This score reflects how many enemies has the player killed.
 
 # Level Analysis
 In the first level of the game (the one we want to replicate) there are 4 type of little enemies and a final boss.
 
 The player can distguish them by the color of his clothes:
 
-**Purple Soldier:** Enemy who only atacks the player with melee atacks (without any weapons), those are the most common enemyes in the level.
+**Purple Soldier:** Enemy who only atacks the player with melee atacks (without any weapons), those are the most common enemies in the level.
 
 **White Soldier:** Enemy who atacks the player throwing explosive items (they look like dynamite), throwing knives, and with melee atacks.
 
