@@ -1,4 +1,6 @@
 # Page Content
+1. [Genre](https://github.com/eriik1212/Effective/wiki/General-Analysis#genre)
+
 
 # Genre
 Teenage Mutant Ninja Turtles, is a Beat 'em Up game, also known as Brawlers, this type of genre is about action games where the protagonist has to fight multiple enemies while passing screens. Is a [side-scrolling ](https://en.wikipedia.org/wiki/Side-scrolling_video_game) 2D game, typically, in those games gameplay mechanics are quite simple, consisting of the protagonist slowly making his way through a large number of enemies. In many brawlers the protagonist is unable to proceed until he has cleared a small portion of the stage of the enemies.
@@ -6,7 +8,8 @@ Teenage Mutant Ninja Turtles, is a Beat 'em Up game, also known as Brawlers, thi
 The first game to feature this genre was Sega's boxing game [Heavyweight Champ](https://lostmediawiki.com/Heavyweight_Champ_(lost_SEGA_arcade_boxing_game;_1976)) in 1976 but  the “Golden Age” for the beat‘em up genre started when the game [Double Dragon](https://www.imdb.com/title/tt0294536/) was launched in 1987. From there, many games were created with varied themes but with similar mechanics
 
 ![Heavyweight Champ (1976)](http://www.gamemuseum.es/wp-content/uploads/2019/02/f0bc7a4f7c0bb9b7b6207785fe1e53d7.jpg) 
-Heavyweight Champ (1976)
+
+_Heavyweight Champ (1976)_
 
 # Similar Games
 
