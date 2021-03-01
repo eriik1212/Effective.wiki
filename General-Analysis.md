@@ -1,4 +1,4 @@
-
+# Page Content
 
 # Genre
 Teenage Mutant Ninja Turtles, is a Beat 'em Up game, also known as Brawlers, this type of genre is about action games where the protagonist has to fight multiple enemies while passing screens. Is a [side-scrolling ](https://en.wikipedia.org/wiki/Side-scrolling_video_game) 2D game, typically, in those games gameplay mechanics are quite simple, consisting of the protagonist slowly making his way through a large number of enemies. In many brawlers the protagonist is unable to proceed until he has cleared a small portion of the stage of the enemies.
