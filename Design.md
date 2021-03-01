@@ -5,11 +5,8 @@
   - [Player Characters](https://github.com/eriik1212/Effective/wiki/Design#player-characters)
   - [Non-Player Characters](https://github.com/eriik1212/Effective/wiki/Design#non-player-characters)
   - [Props, Health & Score](https://github.com/eriik1212/Effective/wiki/Design#props-health--score)
-
-
-* 
-* 
-* 
+* [Level Analysis](https://github.com/eriik1212/Effective/wiki/Design#level-analysis)
+* [Controls](https://github.com/eriik1212/Effective/wiki/Design#controls)
 
 
 # Narrative Structure
