@@ -79,7 +79,7 @@ _Leonardo (blue), Donatello (purple), Michelangelo (orange) and Raphael (red)_
 * **Oroku Saki:** He is the final boss, appearing after deafeating **Krang**. He can make clones of himself and attacks with a sword and lightning bolts from a device.
 
 ## Props, Health & Score
-There are no object that players could pick up and use as weapons. Even so, there are some interactive props around the player that can be used to hit the enemies, such as parking meters and fire hydrants. Furthermore, there can appear some pizza slices through the level. These pizza slices act as a healers, giving back the health that has been taken from the player previously. However, that kind of props and health items do not appear until the second stage. 
+There are no object that players can pick up and use as weapons. Even so, there are some interactive props around the player that can be used to hit the enemies, such as parking meters and fire hydrants. Furthermore, there can appear some pizza slices through the level. These pizza slices act as healers, giving back the health that has been taken from the player previously. However, that kind of props and health items do not appear until the second stage. 
 
 To alert players, some enemies can suddenly appear in front of them by breaking doors and elevators. In addition, there are some in-game "events" in order to surprise the player, such as a group of heavy balls falling from stairs and passing through the map. If any of these balls hit the player, he will receive some damage.
 
