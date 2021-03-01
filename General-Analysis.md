@@ -1,8 +1,8 @@
 # Page Content
 *  [Genre](https://github.com/eriik1212/Effective/wiki/General-Analysis#genre)
-2. [History](https://github.com/eriik1212/Effective/wiki/General-Analysis#history)
-3. [Technical Profile](https://github.com/eriik1212/Effective/wiki/General-Analysis#technical-profile)
-4. [Similar Games](https://github.com/eriik1212/Effective/wiki/General-Analysis#similar-games)
+*  [History](https://github.com/eriik1212/Effective/wiki/General-Analysis#history)
+*  [Technical Profile](https://github.com/eriik1212/Effective/wiki/General-Analysis#technical-profile)
+*  [Similar Games](https://github.com/eriik1212/Effective/wiki/General-Analysis#similar-games)
 
 
 # Genre
