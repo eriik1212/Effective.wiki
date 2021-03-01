@@ -2,6 +2,7 @@
 1. [Genre](https://github.com/eriik1212/Effective/wiki/General-Analysis#genre)
 2. [History](https://github.com/eriik1212/Effective/wiki/General-Analysis#history)
 3. [Similar Games](https://github.com/eriik1212/Effective/wiki/General-Analysis#similar-games)
+4. [Technical Profile](https://github.com/eriik1212/Effective/wiki/General-Analysis#technical-profile)
 
 
 # Genre
