@@ -86,7 +86,9 @@ To alert players, some enemies can suddenly appear in front of them by breaking 
 Above the remaining health of each player there is the score of each one. This score reflects how many enemies has the player killed.
 
 # Level Analysis
-In the first level of the game (the one we want to replicate) there are 4 type of little enemies and a final boss.
+The level objective is to save April O'Neil from his house (is getting burned and full of Shredder soldiers). 
+
+In this first level of the game (the one we want to replicate) there are 4 type of little enemies and a final boss.
 
 The player can distguish them by the color of his clothes:
 
@@ -101,7 +103,13 @@ a laser gun or it can hit the player with an electric whip, generating paralysis
 
 
 In the last scene of the level, enemies get a bit stronger and start using different weapons: an orange enemy appears with a
-shotgun and a couple of white enemies are using katanas.
+shotgun and a couple of white enemies are using katanas. Once you beat them, the final boss appears from behind the floor using a perforator. 
+
+In this level ther aren't items or power-ups that help you, so it is pretty difficult to beat all the enemies without losing any life.
+
+Talking about the colision layout, colison boxes are located in the bodies of each character (interactuable ones), also we can see how the player can move his character not only 2 dimensions but it can move it up and down too, making the player feel that is playing to a 3D game. This type of movement makes that the colison box of the characters can have a lot more of positions, generating a more complex colision layout than a simply 2D game. 
+
+In that level we can find some balls falling from layers at the bottom of the screen, this balls can hit you too, making some sort of interactive entournament and a bit more complexity in the colision layout. 
 
 # Controls
 ### In arcade machines, TMNT has the following controls: 
