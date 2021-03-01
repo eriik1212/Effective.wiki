@@ -1,4 +1,9 @@
 # Page content
+* [Narrative Structure](https://github.com/eriik1212/Effective/wiki/Design#narrative-structure)
+* 
+* 
+* 
+* 
 
 
 # Narrative Structure
