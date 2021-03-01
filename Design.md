@@ -3,6 +3,7 @@
 * [Gameplay](https://github.com/eriik1212/Effective/wiki/Design#gameplay)
   > [Movement](https://github.com/eriik1212/Effective/wiki/Design#movement)
   > [Player Characters](https://github.com/eriik1212/Effective/wiki/Design#player-characters)
+
   > [Non-Player Characters](https://github.com/eriik1212/Effective/wiki/Design#non-player-characters)
 
 
