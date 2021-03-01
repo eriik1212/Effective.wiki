@@ -4,7 +4,7 @@
   - [Movement](https://github.com/eriik1212/Effective/wiki/Design#movement)
   - [Player Characters](https://github.com/eriik1212/Effective/wiki/Design#player-characters)
   - [Non-Player Characters](https://github.com/eriik1212/Effective/wiki/Design#non-player-characters)
-   > [Enemies](https://github.com/eriik1212/Effective/wiki/Design#enemies)
+    > [Enemies](https://github.com/eriik1212/Effective/wiki/Design#enemies)
   - [Props, Health & Score](https://github.com/eriik1212/Effective/wiki/Design#props-health--score)
 * [Level Analysis](https://github.com/eriik1212/Effective/wiki/Design#level-analysis)
 * [Controls](https://github.com/eriik1212/Effective/wiki/Design#controls)
