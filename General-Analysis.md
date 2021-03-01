@@ -1,8 +1,9 @@
 # Page Content
 1. [Genre](https://github.com/eriik1212/Effective/wiki/General-Analysis#genre)
 2. [History](https://github.com/eriik1212/Effective/wiki/General-Analysis#history)
-3. [Similar Games](https://github.com/eriik1212/Effective/wiki/General-Analysis#similar-games)
-4. [Technical Profile](https://github.com/eriik1212/Effective/wiki/General-Analysis#technical-profile)
+3. [Technical Profile](https://github.com/eriik1212/Effective/wiki/General-Analysis#technical-profile)
+4. [Similar Games](https://github.com/eriik1212/Effective/wiki/General-Analysis#similar-games)
+
 
 
 # Genre
@@ -25,6 +26,14 @@ The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukeb
 _Konami's logo_
 
 
+# Technical Profile
+TMNT was firstly released as an arcade game, so it had his own machine version on that time. It used a 68000 running at 8 MHz for a CPU, along with a Z80 running at 3.58 MHz. Used 5 different sound chips, they are 1 YM2151 running at 3.58 MHz, an 007232 chip, a uPD7759 at 0.64 MHz, analog sound samples and a custom chip.
+
+![](https://www.joystixgames.com/wp-content/uploads/2016/10/Teenage-Mutant-Ninja-Turtles-arcade-game-at-Joystix.jpg)
+
+_Teenage Mutant Ninja Turtles arcade cabinet_
+
+
 # Similar Games
 
 * **[Double Dragon](https://www.igdb.com/games/double-dragon) (1987)** is a Beat 'em Up arcade game with an Horizontal Scroll Interface System developed by [Technos Japan](https://www.igdb.com/companies/technos-japan). In this game (that can be played by two people simultaneously), players have to fight against hordes of enemies and move forward into different levels until reach the final boss in order to save a kidnapped girl. The variety of the enemies was small, but these can bring different weapons which can be used by players when beat them, fact that makes the gameplay more attractive.
@@ -40,10 +49,5 @@ _Double Dragon in-game footage_
 _Final Fight in-game footage_
 
 
-# Technical Profile
-TMNT was firstly released as an arcade game, so it had his own machine version on that time. It used a 68000 running at 8 MHz for a CPU, along with a Z80 running at 3.58 MHz. Used 5 different sound chips, they are 1 YM2151 running at 3.58 MHz, an 007232 chip, a uPD7759 at 0.64 MHz, analog sound samples and a custom chip.
 
-![](https://www.joystixgames.com/wp-content/uploads/2016/10/Teenage-Mutant-Ninja-Turtles-arcade-game-at-Joystix.jpg)
-
-_Teenage Mutant Ninja Turtles arcade cabinet_
 
