@@ -1,7 +1,8 @@
 # Page Content
 1. [Genre](https://github.com/eriik1212/Effective/wiki/General-Analysis#genre)
-2. [Similar Games](https://github.com/eriik1212/Effective/wiki/General-Analysis#similar-games)
-3. [History](https://github.com/eriik1212/Effective/wiki/General-Analysis#history)
+2. [History](https://github.com/eriik1212/Effective/wiki/General-Analysis#history)
+3. [Similar Games](https://github.com/eriik1212/Effective/wiki/General-Analysis#similar-games)
+
 
 # Genre
 Teenage Mutant Ninja Turtles, is a Beat 'em Up game, also known as Brawlers, this type of genre is about action games where the protagonist has to fight multiple enemies while passing screens. Is a [side-scrolling ](https://en.wikipedia.org/wiki/Side-scrolling_video_game) 2D game, typically, in those games gameplay mechanics are quite simple, consisting of the protagonist slowly making his way through a large number of enemies. In many brawlers the protagonist is unable to proceed until he has cleared a small portion of the stage of the enemies.
@@ -11,6 +12,17 @@ The first game to feature this genre was Sega's boxing game [Heavyweight Champ](
 ![Heavyweight Champ (1976)](http://www.gamemuseum.es/wp-content/uploads/2019/02/f0bc7a4f7c0bb9b7b6207785fe1e53d7.jpg) 
 
 _Heavyweight Champ (1976)_
+
+
+# History
+Teenage Mutant Ninja Turtles (TMNT) is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ animated series of 1987. It's first version was released for arcade machines in 1989, but a year later (1990) another version of the game was released. This new version was developed as a [Nintendo Entretainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) (NES) videogame, for those who wants to play TMNT at home. This new version was named _Teenage Mutant Ninja Turtles II: The Arcade Game_ to distinguish this new game from the previous version _Teenage Mutant Ninja Turtles_ .
+
+The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukebox reparing company. They first arcade videogame was released in 1978, after that, they began exporting his products to United States. Actually Konami released 432 different machines under this trade name, and it is populary known because the release of some titles like [_Castlevania_](https://en.wikipedia.org/wiki/Castlevania), [_Silent Hill_](https://en.wikipedia.org/wiki/Silent_Hill) or [_Metal Gear_](https://en.wikipedia.org/wiki/Metal_Gear) series. 
+
+![](https://i.blogs.es/8e523a/konami/450_1000.png)
+
+_Konami's logo_
+
 
 # Similar Games
 
@@ -26,6 +38,7 @@ _Double Dragon in-game footage_
 
 _Final Fight in-game footage_
 
+
 # Technical Profile
 TMNT was firstly released as an arcade game, so it had his own machine version on that time. It used a 68000 running at 8 MHz for a CPU, along with a Z80 running at 3.58 MHz. Used 5 different sound chips, they are 1 YM2151 running at 3.58 MHz, an 007232 chip, a uPD7759 at 0.64 MHz, analog sound samples and a custom chip.
 
@@ -33,11 +46,3 @@ TMNT was firstly released as an arcade game, so it had his own machine version o
 
 _Teenage Mutant Ninja Turtles arcade cabinet_
 
-# History
-Teenage Mutant Ninja Turtles (TMNT) is an arcade game released by [Konami](https://es.wikipedia.org/wiki/Konami) in 1989. The game is based on the _Teenage Mutant Ninja Turtles_ animated series of 1987. It's first version was released for arcade machines in 1989, but a year later (1990) another version of the game was released. This new version was developed as a [Nintendo Entretainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) (NES) videogame, for those who wants to play TMNT at home. This new version was named _Teenage Mutant Ninja Turtles II: The Arcade Game_ to distinguish this new game from the previous version _Teenage Mutant Ninja Turtles_ .
-
-The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukebox reparing company. They first arcade videogame was released in 1978, after that, they began exporting his products to United States. Actually Konami released 432 different machines under this trade name, and it is populary known because the release of some titles like [_Castlevania_](https://en.wikipedia.org/wiki/Castlevania), [_Silent Hill_](https://en.wikipedia.org/wiki/Silent_Hill) or [_Metal Gear_](https://en.wikipedia.org/wiki/Metal_Gear) series. 
-
-![](https://i.blogs.es/8e523a/konami/450_1000.png)
-
-_Konami's logo_
