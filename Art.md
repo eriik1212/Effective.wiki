@@ -6,7 +6,7 @@ On the one hand, TMNT is a sci-fi history that takes place in an alternative Uni
 On the other hand, the game does not have a concept art itself, but the serie does. As we said early, they are both connected, so some of the serie elements appear on the arcade game, and some do not. For that reason, we will insert here only the images that appear in the game, but we will link also the website with all the concept art of the serie.
 
 ## Concept Art
-_The following images have been picked from [TurtlePedia](https://turtlepedia.fandom.com/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)/Concept_Art#Vehicles). For extra images (from the 1987 serie) do not hesitate on click the link_
+_The following images have been picked from [TurtlePedia](https://turtlepedia.fandom.com/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)/Concept_Art). For extra images (from the 1987 serie) do not hesitate on click the link_
 
 ### Main Characters 
 ***
