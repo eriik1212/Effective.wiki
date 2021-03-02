@@ -1,8 +1,39 @@
 # Mood Analysis
+The arcade game of Teenage Mutant Ninja Turtles (TMNT) is based on the TMNT series of 1987, so they are connected in some ways. 
+
+On the one hand, TMNT is a sci-fi history that takes place in an alternative Univers where four teenagers become superhero Ninja Turtles due to a mutation. So the protagonist will have to fight their enemies and avoid them to do the evil. With that plot, is expected to see caos, destruction, fights and action scenes, and that is what the creators of the game (as well as the creators of the serie) gave to the consumers.
+
+On the other hand, the game does not have a concept art itself, but the serie does. As we said early, they are both connected, so some of the serie elements appear on the arcade game, and some do not. For that reason, we will insert here only the images that appear in the game, but we will link also the website with all the concept art of the serie.
+
+## Concept Art
+_The following images have been picked from [TurtlePedia](https://turtlepedia.fandom.com/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)/Concept_Art#Vehicles). For extra images (from the 1987 serie) do not hesitate on click the link_
+
+### Main Characters
+![](https://static.wikia.nocookie.net/tmnt/images/0/0e/TMNT-Cells-1-e1410555598843.png/revision/latest?cb=20140912220511)
+![](https://static.wikia.nocookie.net/tmnt/images/5/5d/TMNT-Cells-2-e1410555586510.png/revision/latest?cb=20140912220551)
+![](https://static.wikia.nocookie.net/tmnt/images/d/da/D848472359acb300b0e07e846448e84b.jpg/revision/latest?cb=20140621190228)
+![](https://static.wikia.nocookie.net/tmnt/images/4/40/TMNT-Cells-3-e1410555568234.png/revision/latest?cb=20140912220606)
+![](https://static.wikia.nocookie.net/tmnt/images/c/cd/TMNT-Cells-4-e1410555555133.png/revision/latest?cb=20140912220704)
+![](https://static.wikia.nocookie.net/tmnt/images/f/f2/TMNT-Cells-5-e1410555542438.png/revision/latest?cb=20140912220741)
+![](https://static.wikia.nocookie.net/tmnt/images/3/3b/TMNT-Cells-6-e1410555530919.png/revision/latest?cb=20140912220845)
+![](https://static.wikia.nocookie.net/tmnt/images/f/f5/TMNT-Cells-7-e1410555438421.png/revision/latest?cb=20140912220919)
+![](https://static.wikia.nocookie.net/tmnt/images/c/c5/TMNT-Cells-8-e1410555424564.png/revision/latest?cb=20140912220952)
+![](https://static.wikia.nocookie.net/tmnt/images/2/23/TMNT-Cells-10-e1410555350322.png/revision/latest?cb=20140912221202)
+![](https://static.wikia.nocookie.net/tmnt/images/b/b0/TMNT-Cells-9-e1410555362270.png/revision/latest?cb=20140912221104)
+![](https://static.wikia.nocookie.net/tmnt/images/1/1e/TMNT-Cells-11-e1410555333379.png/revision/latest?cb=20140912221335)
+![](https://static.wikia.nocookie.net/tmnt/images/a/a6/TMNT-Cells-12-e1410555321252.png/revision/latest?cb=20140912221439)
+![](https://static.wikia.nocookie.net/tmnt/images/0/06/TMNT-Cells-13-e1410555309274.png/revision/latest?cb=20140912221542)
+![](https://static.wikia.nocookie.net/tmnt/images/6/66/TMNT-Cells-14-e1410555295748.png/revision/latest?cb=20140912221641)
+![](https://static.wikia.nocookie.net/tmnt/images/e/ed/TMNT-Cells-15-e1410555279389.png/revision/latest?cb=20140912222012)
+
+### Vehicles
+![](https://static.wikia.nocookie.net/tmnt/images/1/11/TMNT-Cells-16-e1410555268251.png/revision/latest?cb=20140912223820)
+![]()
+![]()
+![]()
+
+# Level Art
 _INSERT CONTENT HERE_
 
 # Sprites
-_INSERT CONTENT HERE_
-
-# Level Art
 _INSERT CONTENT HERE_
