@@ -1,20 +1,19 @@
 # Menu's Workflow
 **Title:**
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Title.png)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/title.png)
 
-The title is so simple that have a black background where show you the game name and the company (Konami), and it let you choose in 1 player and 2 player gaming mode inserting coins.
+The title is so simple that have a blue background where show you the game name and the company (Konami), and it let you choose in 1 player and 2 player gaming mode inserting coins.
 
 **Character select:**
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Character%20select.png)
 
-In this scene you can select your character in these tortures which are in four rectangles coloured which their band colour blue (Leonardo or Leo as nickname), orange (Michelangelo or Mike, Mikey as nickname), purple (Donatello or Don, Donnie as nickname) and the last red (Raphael or Raph as nickname)
+In this scene you can select your character in these tortures which are in four coloums coloured which their band colour blue (Leonardo or Leo as nickname), orange (Michelangelo or Mike, Mikey as nickname), purple (Donatello or Don, Donnie as nickname) and the last red (Raphael or Raph as nickname)
 
 **Game Over**:
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Game%20over.jpg)
-
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Game%20Over.png)
 
 The game over scene is not something special, is only when you die the screen appear the “GAME OVER” lyric whit a character similar to the characters whit they band colour. And ask you to insert a coin to continue
 
@@ -28,27 +27,27 @@ When April O’Neill was kidnapping by the villain:
 
 When the villain run away whit April O'Neil:
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%202.jpg)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%202.png)
 
 When the player rescue April O’Neil:
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%203.jpg)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%203.png)
 
 **Scenes**
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%201.jpg) 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%202.jpg)
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%203.jpg)
-
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%201.png)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%202.png)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%203.png)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%204.png)
 **Epilogue**
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Epilogue.gif)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Epilogue.png)
 
 This is a scene where told you the end of the story and it significate that you clear the game, this game does not have a scene that congratulated you to clear the game
 
 There is a grafic where explain you how the games work:
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Grafica.jpg)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Grafica.png)
 # HUD Analysis
 ![](https://i.pinimg.com/originals/38/d7/d6/38d7d6b85e5a3c3149d164426d87df53.jpg)
 
