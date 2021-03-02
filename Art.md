@@ -39,10 +39,9 @@ _The following images have been picked from [TurtlePedia](https://turtlepedia.fa
 ![](https://static.wikia.nocookie.net/tmnt/images/7/7d/TMNT-Cells-53-e1410554606145.png/revision/latest?cb=20140912230106)
 
 ### Objects
-![]()
-![]()
-![]()
-![]()
+![](https://static.wikia.nocookie.net/tmnt/images/4/4f/TMNT-Cells-33-e1410554971634.png/revision/latest?cb=20140912225619)
+![](https://static.wikia.nocookie.net/tmnt/images/4/45/TMNT-Cells-43-e1410554794139.png/revision/latest?cb=20140912231221)
+![](https://static.wikia.nocookie.net/tmnt/images/1/1e/TMNT-Cells-51-e1410554637758.png/revision/latest?cb=20140912231704)
 
 # Level Art
 _INSERT CONTENT HERE_
