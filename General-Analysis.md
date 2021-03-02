@@ -46,7 +46,3 @@ _Double Dragon in-game footage_
 ![Final Fight screenshot](https://i.redd.it/7mbxweto7xb11.jpg)
 
 _Final Fight in-game footage_
-
-
-
-
