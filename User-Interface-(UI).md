@@ -33,6 +33,18 @@ When the villain run away whit April O'Neil:
 When the player rescue April O’Neil:
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%203.jpg)
+
+** Scenes **
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%201.jpg) 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%202.jpg)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%203.jpg)
+
+**Epilogue**
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Epilogue.gif)
+
+This is a scene where told you the end of the story and it significate that you clear the game, this game does not have a scene that congratulated you to clear the game
 # HUD Analysis
 ![](https://i.pinimg.com/originals/38/d7/d6/38d7d6b85e5a3c3149d164426d87df53.jpg)
 
