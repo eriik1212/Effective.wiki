@@ -8,7 +8,9 @@ On the other hand, the game does not have a concept art itself, but the serie do
 ## Concept Art
 _The following images have been picked from [TurtlePedia](https://turtlepedia.fandom.com/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)/Concept_Art#Vehicles). For extra images (from the 1987 serie) do not hesitate on click the link_
 
-### Main Characters
+### Main Characters 
+***
+
 ![](https://static.wikia.nocookie.net/tmnt/images/0/0e/TMNT-Cells-1-e1410555598843.png/revision/latest?cb=20140912220511)
 ![](https://static.wikia.nocookie.net/tmnt/images/5/5d/TMNT-Cells-2-e1410555586510.png/revision/latest?cb=20140912220551)
 ![](https://static.wikia.nocookie.net/tmnt/images/d/da/D848472359acb300b0e07e846448e84b.jpg/revision/latest?cb=20140621190228)
@@ -25,8 +27,10 @@ _The following images have been picked from [TurtlePedia](https://turtlepedia.fa
 ![](https://static.wikia.nocookie.net/tmnt/images/0/06/TMNT-Cells-13-e1410555309274.png/revision/latest?cb=20140912221542)
 ![](https://static.wikia.nocookie.net/tmnt/images/6/66/TMNT-Cells-14-e1410555295748.png/revision/latest?cb=20140912221641)
 ![](https://static.wikia.nocookie.net/tmnt/images/e/ed/TMNT-Cells-15-e1410555279389.png/revision/latest?cb=20140912222012)
+***
 
 ### Vehicles
+***
 ![](https://static.wikia.nocookie.net/tmnt/images/1/11/TMNT-Cells-16-e1410555268251.png/revision/latest?cb=20140912223820)
 ![](https://static.wikia.nocookie.net/tmnt/images/6/6b/TMNT-Cells-19-e1410555219472.png/revision/latest?cb=20140912224231)
 ![](https://static.wikia.nocookie.net/tmnt/images/9/90/TMNT-Cells-20-e1410555205853.png/revision/latest?cb=20140912224302)
@@ -36,11 +40,14 @@ _The following images have been picked from [TurtlePedia](https://turtlepedia.fa
 ![](https://static.wikia.nocookie.net/tmnt/images/4/48/TMNT-Cells-24-e1410555124698.png/revision/latest?cb=20140912224936)
 ![](https://static.wikia.nocookie.net/tmnt/images/6/6d/TMNT-Cells-25-e1410555110998.png/revision/latest?cb=20140912225026)
 ![](https://static.wikia.nocookie.net/tmnt/images/7/7d/TMNT-Cells-53-e1410554606145.png/revision/latest?cb=20140912230106)
+***
 
 ### Objects
+***
 ![](https://static.wikia.nocookie.net/tmnt/images/4/4f/TMNT-Cells-33-e1410554971634.png/revision/latest?cb=20140912225619)
 ![](https://static.wikia.nocookie.net/tmnt/images/4/45/TMNT-Cells-43-e1410554794139.png/revision/latest?cb=20140912231221)
 ![](https://static.wikia.nocookie.net/tmnt/images/1/1e/TMNT-Cells-51-e1410554637758.png/revision/latest?cb=20140912231704)
+***
 
 # Level Art
 _INSERT CONTENT HERE_
