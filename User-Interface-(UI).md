@@ -45,6 +45,10 @@ When the player rescue April O’Neil:
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Epilogue.gif)
 
 This is a scene where told you the end of the story and it significate that you clear the game, this game does not have a scene that congratulated you to clear the game
+
+There is a grafic where explain you how the games work:
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Grafica.jpg)
 # HUD Analysis
 ![](https://i.pinimg.com/originals/38/d7/d6/38d7d6b85e5a3c3149d164426d87df53.jpg)
 
