@@ -25,11 +25,11 @@ When April O’Neill is kidnapped by the villain:
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%201.png)
 
-When the villain run away with April O'Neil:
+When the villain runs away with April O'Neil:
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%202.png)
 
-When the player rescue April O’Neil:
+When the player rescues April O’Neil:
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%203.png)
 
