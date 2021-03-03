@@ -1,52 +1,52 @@
 # Menu's Workflow
-**Title:**
+## Title
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/title.png)
 
 The title is so simple that have a blue background where show you the game name and the company (Konami), and it let you choose in 1 player and 2 player gaming mode inserting coins.
 
-**Character select:**
+## Character Select
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Character%20select.png)
 
 In this scene you can select your character. They are in four coloums coloured with their band colour: blue (Leonardo or Leo as nickname), orange (Michelangelo or Mike, Mikey as nickname), purple (Donatello or Don, Donnie as nickname) and the last red (Raphael or Raph as nickname).
 
-**Game Over**:
+## Game Over
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Game%20Over.png)
 
 The game over scene is not something special, it appears when you die and the screen show the “GAME OVER” lyric. It also ask you to insert a coin to continue.
 
-**Story scene:**
+## Story Scenes
 
 These are scenes that tell the player important parts of the story:
 
-When April O’Neill is kidnapped by the villain:
+**When April O’Neill is kidnapped by the villain:**
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%201.png)
 
-When the villain runs away with April O'Neil:
+**When the villain runs away with April O'Neil:**
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%202.png)
 
-When the player rescues April O’Neil:
+**When the player rescues April O’Neil:**
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/history%203.png)
 
-**Scenes**
+## Scenes
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%201.png)
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%202.png)
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%203.png)
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/scene%204.png)
 
-**Epilogue**
+## Epilogue
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Epilogue.png)
 
 This scene explain to the player the end of the story and demonstrate that you clear the game, this game does not have a scene to congratulate the player for clearing the game.
 
-Here we made a grafic to explain the workflow of the menus:
+**Here we made a grafic to explain the workflow of the menus:**
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Grafica.png)
 
