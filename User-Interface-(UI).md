@@ -9,13 +9,13 @@ The title is so simple that have a blue background where show you the game name 
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Character%20select.png)
 
-In this scene you can select your character. They are in four coloums coloured with their band colour: blue (Leonardo or Leo as nickname), orange (Michelangelo or Mike, Mikey as nickname), purple (Donatello or Don, Donnie as nickname) and the last red (Raphael or Raph as nickname)
+In this scene you can select your character. They are in four coloums coloured with their band colour: blue (Leonardo or Leo as nickname), orange (Michelangelo or Mike, Mikey as nickname), purple (Donatello or Don, Donnie as nickname) and the last red (Raphael or Raph as nickname).
 
 **Game Over**:
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Game%20Over.png)
 
-The game over scene is not something special, it appears when you die and the screen show the “GAME OVER” lyric. It also ask you to insert a coin to continue
+The game over scene is not something special, it appears when you die and the screen show the “GAME OVER” lyric. It also ask you to insert a coin to continue.
 
 **Story scene:**
 
