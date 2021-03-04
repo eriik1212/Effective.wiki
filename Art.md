@@ -53,9 +53,9 @@ _The following images have been picked from [TurtlePedia](https://turtlepedia.fa
 ## Stage 1
 The purpose of this stage is to save the turtles friend, April O'Neil, on her apartment. At that moment, the entire city where they find themself is under attack, so all buildings and apartments are collapsing and in fire. For this reason, the art of this level is completly caotic, with flames everywhere and the sorrounding area wrecked. In addition, when players arrive at April's apartment, the first boss appears form underground with a drill, causing more caos adn destruction.
 
-![](https://github.com/eriik1212/Effective/blob/main/TileMapSetStage1.png)
+![](https://github.com/eriik1212/Effective/blob/main/Art/TileMapSetStage1.png)
 
-_The following image shows the tileset of the Stage 1._
+_Tileset of the Stage 1._
 
 # Sprites
 _INSERT CONTENT HERE_
