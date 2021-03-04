@@ -70,4 +70,5 @@ The purpose of this stage is to save the turtles friend, April O'Neil, on her ap
 _Tileset of the Stage 1._
 
 # Sprites
+![Leonardo](TMNT_Leonardo)
 _INSERT CONTENT HERE_
