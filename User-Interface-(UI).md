@@ -12,7 +12,7 @@ https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#epilogue)
 https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#hud-analysis)
 * [UI Elements's Spritesheet](https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#ui-elements-spritesheet)
 
-# Menu's Workflow
+# Menus' Workflow
 ## Title
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/title.png)
