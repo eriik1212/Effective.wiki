@@ -1,7 +1,7 @@
 # Mood Analysis
 The arcade game of Teenage Mutant Ninja Turtles (TMNT) is based on the TMNT series of 1987, so they are connected in some ways. 
 
-On the one hand, TMNT is a sci-fi history that takes place in an alternative Univers where four teenagers become superhero Ninja Turtles due to a mutation. So the protagonist will have to fight their enemies and avoid them to do the evil. With that plot, is expected to see caos, destruction, fights and action scenes, and that is what the creators of the game (as well as the creators of the serie) gave to the consumers.
+On the one hand, TMNT is a sci-fi history that takes place in an alternative Univers where four teenagers become superhero Ninja Turtles due to a mutation, so the protagonist will have to fight their enemies and avoid them to do the evil. With that plot, is expected to see caos, destruction, fights and action scenes, and that is what the creators of the game (as well as the creators of the serie) gave to the consumers.
 
 On the other hand, the game does not have a concept art itself, but the serie does. As we said early, they are both connected, so some of the serie elements appear on the arcade game, and some do not. For that reason, we will insert here only the images that appear in the game, but we will link also the website with all the concept art of the serie.
 
@@ -50,7 +50,12 @@ _The following images have been picked from [TurtlePedia](https://turtlepedia.fa
 ***
 
 # Level Art
-_INSERT CONTENT HERE_
+## Stage 1
+The purpose of this stage is to save the turtles friend, April O'Neil, on her apartment. At that moment, the entire city where they find themself is under attack, so all buildings and apartments are collapsing and in fire. For this reason, the art of this level is completly caotic, with flames everywhere and the sorrounding area wrecked. In addition, when players arrive at April's apartment, the first boss appears form underground with a drill, causing more caos adn destruction.
+
+**The following image shows the tileset of the _Stage 1_.**
+
+![](https://github.com/eriik1212/Effective/blob/main/TileMapSetStage1.png)
 
 # Sprites
 _INSERT CONTENT HERE_
