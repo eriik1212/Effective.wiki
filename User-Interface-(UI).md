@@ -79,5 +79,5 @@ This scene explain to the player the end of the story and demonstrate that you c
 * Above the player's life and in white, we see his score. 
 
 
-# UI elements' Spritesheet
+# UI Elements' Spritesheet
 _INSERT CONTENT HERE_
