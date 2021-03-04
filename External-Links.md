@@ -1,11 +1,24 @@
 # Homepage
-_INSERT CONTENT HERE_
+* [Teenage Mutant Ninja Turtles (TMNT) - **HobbyConsolas**](https://www.hobbyconsolas.com/reportajes/teenage-mutant-ninja-turtles-analisis-retro-recreativa-144894)
+* [Teenage Mutant Ninja Turtles (TMNT) - **WikiPedia**](https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(arcade_game))
+* [Teenage Mutant Ninja Turtles (TMNT) - **VidaExtra**](https://www.vidaextra.com/analisis/teenage-mutant-ninja-turtles-arcade-1989-analisis-review-experiencia-juego-clasico-konami)
 
 # General Analysis
-_INSERT CONTENT HERE_
+* [Konami **Official Website** in English](https://www.konami.com/en/)
+* [Beat 'em Up - **MobyGames**](https://www.mobygames.com/game-group/genre-beat-em-up-brawler)
+* [Similar Games - **HobbyConsolas**](https://www.hobbyconsolas.com/listas/10-mejores-beatem-recreativa-historia-561337)
+* [Double Dragon - **IGDB**](https://www.igdb.com/games/double-dragon)
+* [Techons Japan - **IGDB**](https://www.igdb.com/companies/technos-japan)
+* [Final Fight - **IGDB**](https://www.igdb.com/games/final-fight)
+* [Capcom - **IGDB**](https://www.igdb.com/companies/capcom)
 
 # Design
-_INSERT CONTENT HERE_
+* [Technical Profile - **International Arcade Museum**](https://www.arcade-museum.com/game_detail.php?game_id=10052)
+* [Teenage Mutant Ninja Turtles (TMNT) - Gameplay - **WikiPedia**](https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(arcade_game)#Gameplay)
+* [Donatello - **TMNT Wiki**](https://tmnt2012series.fandom.com/wiki/Donatello)
+* [Raphael - **TMNT Wiki**](https://tmnt2012series.fandom.com/wiki/Raphael)
+* [Michelangelo - **TMNT Wiki**](https://tmnt2012series.fandom.com/wiki/Michelangelo)
+* [Leonardo - **TMNT Wiki**](https://tmnt2012series.fandom.com/wiki/Leonardo)
 
 # User Interface (UI)
 _INSERT CONTENT HERE_
@@ -14,4 +27,4 @@ _INSERT CONTENT HERE_
 _INSERT CONTENT HERE_
 
 # Art
-_INSERT CONTENT HERE_
+* [TMNT Concept Art - **TMNT Wiki**](https://turtlepedia.fandom.com/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)/Concept_Art)
