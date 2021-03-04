@@ -1,3 +1,17 @@
+# Page Content
+* [Menus' Workflow](https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#menus-workflow)
+  * [Title](https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#title)
+  * [Character Select](https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#character-select)
+  * [Game Over](https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#game-over)
+  * [Story Scenes](https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#story-scenes)
+  * [Scenes](
+https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#scenes)
+  * [Epilogue](
+https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#epilogue)
+* [HUD Analysis](
+https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#hud-analysis)
+* [UI Elements's Spritesheet](https://github.com/eriik1212/Effective/wiki/User-Interface-(UI)#ui-elements-spritesheet)
+
 # Menu's Workflow
 ## Title
 
