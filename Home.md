@@ -23,23 +23,23 @@ The gameplay mechanics are simple: an Horizontal Scrolling Interface System comb
 
 ## Team Members
 Erik Martín Garzón
-* [insert responsability]
+* Audio/Code
 * Github: [Eriik1212](https://github.com/eriik1212)
 
 David Boces Obis
-* [insert responsability]
+* Art/Code
 * Github: [VoZeS](https://github.com/VoZeS)
 
 Jan Carbonell Muñoz
-* [Insert responsability]
+* Art
 * Github: [JCarbonell01](https://github.com/JCarbonell01)
 
 Juan de Dios García Salguero
-* [insert responsability]
+* Art
 * Github: [Jedtra](https://github.com/Jedtra) 
 
 Chising Joaquin Lien Cong
-* [insert responsability]
+* Q&A
 * Github: [Noche39](https://github.com/Noche39)
 
 _INSERT TEAM MEMBER'S PHOTO_
