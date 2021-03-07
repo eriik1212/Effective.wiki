@@ -82,5 +82,5 @@ Click [here](https://github.com/eriik1212/Effective/tree/main/Art/Sprites) to se
   * [Boss & Shredder](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Boss%26Shredder.png)
   * [Orange Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Orange_enemy.png)
   * [Purple Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Purple_enemy.png)
-  * [Robot Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Robot_enemy.png)
+  * [Roadkill Rodneys](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Robot_enemy.png)
   * [White Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/White_enemy.png)
