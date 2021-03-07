@@ -12,11 +12,11 @@ Click [here](https://github.com/eriik1212/Effective/tree/main/Game%20Audio/Music
 
 ![](https://github.com/eriik1212/Effective/blob/main/Audio%20pictures/Characters_selection.png?raw=true)
 
-* [Fire! (Scene 1, Stage 1)](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/Music/03%20Fire!%20(Scene%201%2C%20Stage%201).ogg)
+* [Fire! (Scene 1, Stage 1)](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/Music/03%20Fire!%20Scene%201%20Stage%201.ogg)
 
 ![](https://github.com/eriik1212/Effective/blob/main/Audio%20pictures/Fire!%20(Scene%201,%20Stage%201).png?raw=true)
 
-* [April's Room (Scene 1, Stage 2)](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/Music/04%20April's%20Room%20(Scene%201%2C%20Stage%202).ogg)
+* [April's Room (Scene 1, Stage 2)](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/Music/04%20April's%20Room%20Scene%201%20Stage%202.ogg)
 
 ![](https://github.com/eriik1212/Effective/blob/main/Audio%20pictures/April's%20Room%20(Scene%201,%20Stage%202).png?raw=true)
 
