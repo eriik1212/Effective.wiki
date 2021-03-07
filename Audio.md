@@ -24,6 +24,13 @@ Click [here](https://github.com/eriik1212/Effective/tree/main/Game%20Audio/Music
 
 ![](https://github.com/eriik1212/Effective/blob/main/Audio%20pictures/Shredder%20final.png?raw=true)
 
+* [Continue Music](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/Music/07%20Continue.ogg)
+
+![](https://github.com/eriik1212/Effective/blob/main/Audio%20pictures/Continue.png?raw=true)
+
+* [Game Over](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/Music/08%20Game%20Over.ogg)
+
+![](https://github.com/eriik1212/Effective/blob/main/Audio%20pictures/Game%20Over.png?raw=true)
 
 # FX
 _INSERT CONTENT HERE_
