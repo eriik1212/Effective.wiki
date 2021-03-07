@@ -21,7 +21,8 @@
 * [Leonardo - **TMNT Wiki**](https://tmnt2012series.fandom.com/wiki/Leonardo)
 
 # Audio
-_INSERT CONTENT HERE_
+[Music-**Soundcloud**-Sega Genesis 16-Bit's profile](https://soundcloud.com/sega-16bit-music/sets/teenage-mutant-ninja-turtles)
+[FX-**Youtube**-Jeff.P channel](https://www.youtube.com/watch?v=YV8CGDenbrk)
 
 # Art
 * [TMNT Concept Art - **TMNT Wiki**](https://turtlepedia.fandom.com/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)/Concept_Art)
