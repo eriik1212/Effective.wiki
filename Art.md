@@ -81,6 +81,6 @@ Click [here](https://github.com/eriik1212/Effective/tree/main/Art/Sprites) to se
   * [Rocksteady & Shredder](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Boss%2B%2BShredder.png)
     * [Rocksteady Damaged](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Boss_LowHp.png)
   * [Orange Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Orange_enemy.png)
-  * [Purple Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Purple_enemy.png)
+  * [Purple Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Purple-enemy.png)
   * [Roadkill Rodneys](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Robot_enemy.png)
   * [White Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/White_enemy.png)
