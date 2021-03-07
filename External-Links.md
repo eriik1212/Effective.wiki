@@ -20,9 +20,6 @@
 * [Michelangelo - **TMNT Wiki**](https://tmnt2012series.fandom.com/wiki/Michelangelo)
 * [Leonardo - **TMNT Wiki**](https://tmnt2012series.fandom.com/wiki/Leonardo)
 
-# User Interface (UI)
-_INSERT CONTENT HERE_
-
 # Audio
 _INSERT CONTENT HERE_
 
