@@ -71,4 +71,16 @@ _Tileset of the Stage 1._
 
 # Sprites
 
-Click [here](https://github.com/eriik1212/Effective/tree/main/Art/Sprites/Characters) to see the sprites folder.
+Click [here](https://github.com/eriik1212/Effective/tree/main/Art/Sprites) to see the sprites folder.
+* [Characters](https://github.com/eriik1212/Effective/tree/main/Art/Sprites/Characters)
+  * [Donatello](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Characters/Donatello.png)
+  * [Leonardo](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Characters/Leonardo.png)
+  * [Michelangelo](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Characters/Michelangelo.png)
+  * [Raphael](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Characters/Raphael.png)
+
+* [Enemies](https://github.com/eriik1212/Effective/tree/main/Art/Sprites/Enemies)
+  * [Boss & Shredder](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Boss%26Shredder.png)
+  * [Orange Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Orange_enemy.png)
+  * [Purple Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Purple_enemy.png)
+  * [Robot Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Robot_enemy.png)
+  * [White Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/White_enemy.png)
