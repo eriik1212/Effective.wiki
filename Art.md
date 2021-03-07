@@ -78,7 +78,7 @@ Click [here](https://github.com/eriik1212/Effective/tree/main/Art/Sprites) to se
   * [Michelangelo](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Characters/Michelangelo.png)
   * [Raphael](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Characters/Raphael.png)
 * [Enemies](https://github.com/eriik1212/Effective/tree/main/Art/Sprites/Enemies)
-  * [Rocksteady & Oroku Saki](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Boss%26Shredder.png)
+  * [Rocksteady & Shredder](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Boss%26Shredder.png)
   * [Orange Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Orange_enemy.png)
   * [Purple Enemy](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Purple_enemy.png)
   * [Roadkill Rodneys](https://github.com/eriik1212/Effective/blob/main/Art/Sprites/Enemies/Robot_enemy.png)
