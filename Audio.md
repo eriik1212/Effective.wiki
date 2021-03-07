@@ -1,3 +1,7 @@
+# Page Content
+* [Music]()
+* [FX]()
+
 # Music
 Click [here](https://github.com/eriik1212/Effective/tree/main/Game%20Audio/Music) to see the entire music folder.
 * [Opening music](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/Music/01%20Opening%20Demo.ogg)
