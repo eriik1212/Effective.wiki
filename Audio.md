@@ -1,6 +1,6 @@
 # Page Content
-* [Music]()
-* [FX]()
+* [Music](https://github.com/eriik1212/Effective/wiki/Audio#music)
+* [FX](https://github.com/eriik1212/Effective/wiki/Audio#fx)
 
 # Music
 Click [here](https://github.com/eriik1212/Effective/tree/main/Game%20Audio/Music) to see the entire music folder.
