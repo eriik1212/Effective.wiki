@@ -13,7 +13,7 @@
 * [Capcom - **IGDB**](https://www.igdb.com/companies/capcom)
 
 # UI (User Interface)
-* [TMNT - **PlayRetroGames**](https://www.playretrogames.com/3950-teenage-mutant-ninja-turtles)
+* [UI & HUD - **PlayRetroGames**](https://www.playretrogames.com/3950-teenage-mutant-ninja-turtles)
 
 # Design
 * [Technical Profile - **International Arcade Museum**](https://www.arcade-museum.com/game_detail.php?game_id=10052)
