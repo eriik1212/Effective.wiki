@@ -76,5 +76,9 @@ All the sounds you can see in the list below are in .WAV format, so they can onl
 * [Shredder final laugh](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/21%20Shredder%20laugh.wav) - _Shredder laughs at the end of the level_
 
 ## Other general FX
- 
+* [Lost life](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Others/04%20Lost%20Life.wav) - _Sound of a turtle loosing a life_
+* [Enemy explosion](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Others/06%20Enemy%20explosion.wav) - _Sound of an explosion when an enemy dies_
+* [TNT explosion](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Others/07%20TNT%20explosion.wav) - _Sound of some sort of explosive thrown by an enemy_
+* [Balls downstairs](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Others/22%20Ball%20Falling.wav) - _Sound made by the balls falling downstairs_
+* [Broken door](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Others/Broken%20door.wav) - _Sound made by enemies breaking the doors of the burning building_
 
