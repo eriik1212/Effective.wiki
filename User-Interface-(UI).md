@@ -27,7 +27,7 @@ In this scene you can select your character. They are in four coloums coloured w
 
 ## Game Over
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/UI%20images/Game%20Over.png)
+![](https://github.com/eriik1212/Effective/blob/main/Audio%20pictures/Game%20Over.png?raw=true)
 
 The game over scene is not something special, it appears when you die and the screen show the “GAME OVER” lyric. It also ask you to insert a coin to continue.
 
@@ -80,4 +80,4 @@ This scene explain to the player the end of the story and demonstrate that you c
 
 
 # UI Elements' Spritesheet
-_INSERT CONTENT HERE_
+Click [here]() to see the entire UI Elements' Spritesheet.
