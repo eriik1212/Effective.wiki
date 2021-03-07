@@ -12,6 +12,9 @@
 * [Final Fight - **IGDB**](https://www.igdb.com/games/final-fight)
 * [Capcom - **IGDB**](https://www.igdb.com/companies/capcom)
 
+# UI (User Interface)
+* [TMNT - **PlayRetroGames**](https://www.playretrogames.com/3950-teenage-mutant-ninja-turtles)
+
 # Design
 * [Technical Profile - **International Arcade Museum**](https://www.arcade-museum.com/game_detail.php?game_id=10052)
 * [Teenage Mutant Ninja Turtles (TMNT) - Gameplay - **WikiPedia**](https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(arcade_game)#Gameplay)
@@ -21,8 +24,8 @@
 * [Leonardo - **TMNT Wiki**](https://tmnt2012series.fandom.com/wiki/Leonardo)
 
 # Audio
-* [Music-**Soundcloud**-Sega Genesis 16-Bit's profile](https://soundcloud.com/sega-16bit-music/sets/teenage-mutant-ninja-turtles)
-* [FX-**Youtube**-Jeff.P channel](https://www.youtube.com/watch?v=YV8CGDenbrk)
+* [Music - **Soundcloud** - Sega Genesis 16-Bit's profile](https://soundcloud.com/sega-16bit-music/sets/teenage-mutant-ninja-turtles)
+* [FX - **Youtube** - Jeff.P channel](https://www.youtube.com/watch?v=YV8CGDenbrk)
 
 # Art
 * [TMNT Concept Art - **TMNT Wiki**](https://turtlepedia.fandom.com/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)/Concept_Art)
