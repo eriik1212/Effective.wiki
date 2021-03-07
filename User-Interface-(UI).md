@@ -80,4 +80,4 @@ This scene explain to the player the end of the story and demonstrate that you c
 
 
 # UI Elements' Spritesheet
-Click [here]() to see the entire UI Elements' Spritesheet.
+Click [here](https://raw.githubusercontent.com/eriik1212/Effective/main/Art/Sprites/UI%20%26%20HUD/UI_HUD_SPRITES.png) to see the entire UI Elements' Spritesheet.
