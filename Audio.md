@@ -37,13 +37,13 @@ Click [here](https://github.com/eriik1212/Effective/tree/main/Game%20Audio/Music
 ![](https://github.com/eriik1212/Effective/blob/main/Audio%20pictures/Game%20Over.png?raw=true)
 
 # Sound Efects (SFX)
-All the sounds you can see in the list below are in .WAV format, so they can only be heard if you download it. If you click [here](https://github.com/eriik1212/Effective/tree/main/Game%20Audio/FX) you will be redirected to a general folder with all the sounds.
+All the sounds you can see in the list below are in .WAV format, so they can only be heard if you download it. If you click [here](https://github.com/eriik1212/Effective/tree/main/Game%20Audio/FX) you will be redirected to a general folder with all the sounds. Some dialogs are not included in the dialogs folder, thats because they are in the character folder.
 
 ## Dialogs FX
 * [Cowabunga!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Dialogs/01%20Cowabunga.wav) - _Inserted coin effect_
 * [Fire!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Dialogs/02%20Fire!.wav) - _Turtles see the burning building_
 * [Hang on April!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Dialogs/03%20Hang%20on%20April.wav) - _Turtles go saving April from the building_
-* [Atack!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Dialogs/10%20Ataack.wav) - _Turtle when the level starts_
+* [Attack!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Dialogs/10%20Ataack.wav) - _Turtles says this when the level starts_
 * [April's scream](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Dialogs/11%20April%20Scream.wav) - _Heard just before getting in her room_
 * [Help me!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Dialogs/12%20Help%20me%20April.wav) - _April says it when you get to her room_
 * [Shell shock!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Dialogs/Shell%20shock%20(last%20life%20lost).wav) - _Turtle says this when he misses a life_
@@ -56,6 +56,25 @@ All the sounds you can see in the list below are in .WAV format, so they can onl
 * [Punch (miss)](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Punch%20and%20hit/Punch%20(miss).wav) - _Player missing a melee atack_
 * [Hit to a thrown weapon](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Punch%20and%20hit/Punch%20Shuriken.wav) - _Heard when planer hit a thrown weapon with his melee atack_
 
-## Roadkill Roadney FX
-* 
+## Roadkill Rodney FX
+* [Roadkill Rodney hit](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Roadkill%20Rodney/08%20Roadkill%20Rodney%20hit.wav) - _When Roadkill gets punched_
+* [Do not resist us!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Roadkill%20Rodney/09%20Do%20not%20resist%20us.wav) - _Roadkill says it to the player when he saw him_
+* [Roadkill Rodney drift](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Roadkill%20Rodney/13%20Roadkill%20drift.wav) - _Sound that makes Roadkill when he change of direction_
+* [Roadkill Rodney attack 1](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Roadkill%20Rodney/Roadkill%20Electrocution.wav) - _Roadkill electrocutate the player using an electric whip_
+* [Roadkill Rodney attack 2](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Roadkill%20Rodney/Roadkill%20shoot.wav) - _Roadkill shot_
+* [Roadkill appears](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Roadkill%20Rodney/Roadkill%20appears.wav) - _Roadkill came out of the floor, making like a drill sound_
+
+## Boss FX
+* [Drill effect 1](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/14%20Drill%201.wav) - _Drill where boss comes is behind the floor_
+* [Drill effect 2](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/15%20Drill%202.wav) - _Drill when gets the surface_
+* [Drill and elevator doors](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/16%20Drill%20and%20elevator%20doors.wav) - _Sound made by automatic doors, like the drill one or the elevators_
+* [Boss and last stage soldier machinegun](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/17%20Rino%20machinegun.wav) - _Weapon used by the final boss and a last stage soldier_
+* [Death boss](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/17%20Rino%20machinegun.wav) - _Sound made by the boss when dies_
+* [Say your prayers!](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/19%20Say%20your%20prayers%20boss.wav) - _The boss says this to the turtles when he appears_
+* [Boss hit](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/23%20Rino%20gets%20punched.wav) - _Sound made by boss when gets hit_ 
+* [Broken window](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/20%20Broken%20window.wav) - _When Shredder gets April and get out of the building breaking a window_
+* [Shredder final laugh](https://github.com/eriik1212/Effective/blob/main/Game%20Audio/FX/Boss/21%20Shredder%20laugh.wav) - _Shredder laughs at the end of the level_
+
+## Other general FX
+ 
 
