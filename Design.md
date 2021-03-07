@@ -1,4 +1,4 @@
-# Page content
+# Page Content
 * [Narrative Structure](https://github.com/eriik1212/Effective/wiki/Design#narrative-structure)
 * [Gameplay](https://github.com/eriik1212/Effective/wiki/Design#gameplay)
   - [Movement](https://github.com/eriik1212/Effective/wiki/Design#movement)
