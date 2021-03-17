@@ -126,6 +126,7 @@ In that level we can find some balls falling from layers at the bottom of the sc
 
 # Controls
 ### In arcade machines, TMNT has the following controls: 
+![](https://github.com/eriik1212/Effective/blob/main/Controls/controls_v1.png?raw=true)
 
 * A joystick for movement, a jumping button and another one to attack.
 
