@@ -66,17 +66,17 @@ This scene explain to the player the end of the story and demonstrate that you c
 
 # HUD Analysis
 
-![](https://i.pinimg.com/originals/38/d7/d6/38d7d6b85e5a3c3149d164426d87df53.jpg)
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Art/Sprites/UI%20%26%20HUD/HUD_Analysis.png)
 
-* We can see 4 rectangles that are for each of the characters, with a numbering outside the frame, indicating which player it is. 
+* **Blue Color:** We can see 4 rectangles that are for each of the characters, with a numbering outside the frame, indicating which player it is. 
 
-* If you don't insert a coin, you will not be able to play with the character and in the HUD life will disappear and a text will appear asking you to insert a coin. 
+* **Red Color:** If you don't insert a coin, you will not be able to play with the character and in the HUD life will disappear and a text will appear asking you to insert a coin. 
 
-* We see the player's life indicated by some rectangles that scale from the color of the chosen character to white, with a total of 10. 
+* **Purple Color:** We see the player's life indicated by some rectangles that scale from the color of the chosen character to white, with a total of 10. 
 
-* To the left of each player's life, we find the number of remaining lives in green, these are linked to the number of coins you introduce. 
+* **Orange Color:** To the left of each player's life, we find the number of remaining lives in green, these are linked to the number of coins you introduce. 
 
-* Above the player's life and in white, we see his score. 
+* **Green Color:** Above the player's life and in white, we see his score. 
 
 
 # UI Elements' Spritesheet
