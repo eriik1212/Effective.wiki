@@ -126,12 +126,13 @@ In that level we can find some balls falling from layers at the bottom of the sc
 
 # Controls
 ### In arcade machines, TMNT has the following controls: 
-![](https://github.com/eriik1212/Effective/blob/main/Controls/controls_v1.png?raw=true)
+![](https://d1phco5nl3d92c.cloudfront.net/2016/06/29171237/Tortugas-Ninja.jpg)
 
 * A joystick for movement, a jumping button and another one to attack.
 
 * In addition, each character can perform a special hit by pressing the jump button and the attack button at the same time.  
 
-![](https://d1phco5nl3d92c.cloudfront.net/2016/06/29171237/Tortugas-Ninja.jpg)
+![](https://github.com/eriik1212/Effective/blob/main/Controls/controls_v1.png?raw=true)
+
 
 _Joysticks and buttons of an arcade machine_
