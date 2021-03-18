@@ -25,7 +25,7 @@ The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukeb
 _Konami's logo_
 
 # Market Positioning & History of Versions
-The first version of Teenage Mutant Ninja Turtles was released for the arcade machines in 1989. Due to the popularity of the game, a year later Konami decided to realease new versions oriented to consoles, for those players who want to play Teenage Mutant Ninja turtles at home. This new versions for consoles were renamed to distinguish the new console version from the old one despite they were the same game with some variations.
+The first version of Teenage Mutant Ninja Turtles was released for the arcade machines in 1989. Due to the popularity of the game, a year later Konami decided to release new versions oriented to consoles, for those players who want to play Teenage Mutant Ninja turtles at home. This new versions for consoles were renamed to distinguish the new console version from the old one despite they were the same game with some variations.
 
 | | Arcade | Famicom/NES | Home Computers (ZX Spectrum, Amiga, Amstrad CPC, Atari ST, MS-DOS y Commodore 64)| Microsoft Xbox, PlayStation 2, Nintendo GameCube| Xbox 360|
 | ----- | ------ | ----------- | --------------| ----------------| -----|
