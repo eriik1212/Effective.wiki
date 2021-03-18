@@ -27,9 +27,9 @@ _Konami's logo_
 # Market Positioning & History of Versions
 The first version of Teenage Mutant Ninja Turtles was released for the arcade machines in 1989. Due to the popularity of the game, a year later Konami decided to realease new versions oriented to consoles, for those players who want to play Teenage Mutant Ninja turtles at home. This new versions for consoles were renamed to distinguish the new console version from the old one despite they were the same game with some variations.
 
-| Country\Platform| Arcade | Famicom/NES | Home Computers (ZX Spectrum, Amiga, Amstrad CPC, Atari ST, MS-DOS y Commodore 64)| Microsoft Xbox, PlayStation 2, Nintendo GameCube| Xbox 360|
+| | Arcade | Famicom/NES | Home Computers (ZX Spectrum, Amiga, Amstrad CPC, Atari ST, MS-DOS y Commodore 64)| Microsoft Xbox, PlayStation 2, Nintendo GameCube| Xbox 360|
 | ----- | ------ | ----------- | --------------| ----------------| -----|
-| **Title** | Teenage Mutant Ninja Turtles | Teenage Mutant Ninja Turtles II: The Arcade Game| Teenage Mutant Hero Turtles: The Coin Op| Teenage Mutant Ninja Turtles II: Battle Nexus| Teenage Mutant Ninja Turtles: 1989 Classic Arcade|
+| **TITLE** | Teenage Mutant Ninja Turtles | Teenage Mutant Ninja Turtles II: The Arcade Game| Teenage Mutant Hero Turtles: The Coin Op| Teenage Mutant Ninja Turtles II: Battle Nexus| Teenage Mutant Ninja Turtles: 1989 Classic Arcade|
 | **NA**| November 15, 1989| December 1990| | 2004| March 14, 2007|
 | **EU**| 1989 |  November 14, 1991| 1991| 2004| |
 | **AU**| 1989| | | 2004| October 31, 2007|
