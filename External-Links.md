@@ -11,6 +11,7 @@
 * [Techons Japan - **IGDB**](https://www.igdb.com/companies/technos-japan)
 * [Final Fight - **IGDB**](https://www.igdb.com/games/final-fight)
 * [Capcom - **IGDB**](https://www.igdb.com/companies/capcom)
+* [History of versions - **TMNT wiki**](https://tortugasninja.fandom.com/es/wiki/Teenage_Mutant_Ninja_Turtles_(arcade_-_1989)#Teenage_Mutant_Ninja_Turtles_II:_The_Arcade_Game) 
 
 # UI (User Interface)
 * [UI & HUD - **PlayRetroGames**](https://www.playretrogames.com/3950-teenage-mutant-ninja-turtles)
