@@ -138,7 +138,7 @@ _Heavy ball falling from stairs event_
 
 Above the remaining health of each player there is the score of each one. This score reflects how many enemies has the player killed.
 
-![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Props%2C%20Health%20%26%20Score/Score.png)
+![](https://github.com/eriik1212/Effective/blob/main/Design/Props%2C%20Health%20%26%20Score/Score.png)
 
 _Remaining Health of P1 (Green Square) & Score of P1 (Red Square)_
 
