@@ -183,7 +183,7 @@ Talking about the colision layout, colison boxes are located in the bodies of ea
 
 * We use the color white to mark the boundary of the map.
 
-In that level we can find some balls falling from layers at the bottom of the screen, this balls can hit you too, making some sort of interactive entournament and a bit more complexity in the colision layout. 
+In this level we can find some balls falling from layers at the bottom of the screen, this balls can hit you too, making some sort of interactive entournament and a bit more complexity in the colision layout. 
 
 ![](https://github.com/eriik1212/Effective/blob/main/Design/LevelMap/hitbox.png)
 
