@@ -62,41 +62,85 @@ _Leonardo (blue), Donatello (purple), Michelangelo (orange) and Raphael (red)_
 ### Enemies
 * **Foot Soldiers:** These are distinguish by the color of their clothes.
 
-  * _Purple_ – Unarmed (first stage) or equippied with spears (rest of stages).
+ _Purple_ – Unarmed (first stage) or equippied with spears (rest of stages).
 
-  * _Orange_ - Unarmed (first stage) or equippied with guns (rest of stages).
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/PurpleSoldier.png)
+ 
+   _Orange_ - Unarmed (first stage) or equippied with guns (rest of stages).
 
-  * _Pink_ – Equippied with a mallet or guns.
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/OrangeSoldier.png)
 
-  * _White_ – Equippied with kattanas or daggers.
+   _Pink_ – Equippied with a mallet or guns.
 
-  * _Yellow_ - Equippied with some form of boomerang, or bombs.
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/PinkSoldier.png)
+
+   _White_ – Equippied with kattanas or daggers.
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/WhiteEnemy.png)
+
+   _Yellow_ - Equippied with some form of boomerang, or bombs.
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/YellowSoldier.png)
 
 * **Mousers:** These robots are able to break walls and floors to surprise the player and have the ability to latch onto the player's arm, forcing them to shake it off.
 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/Mouser.png)
+
 * **Roadkill Rodneys:** These are robots that have a tentacle that is able to electrocute and paralize the player.
 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/RoadkillRodney.png)
+
 * **Tubular Transports:** These air enemies are like mosquitos with laser guns to attack the players.
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/TubularTransports.png)
 
 ### Bosses
 * **Rocksteady:** First boss off the arcade game. It can shoot and kick the player. This enemy also appears in the second bossfight helping **Bebop**.
 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/Rocksteady.png)
+
 * **Bebop:** Second boss equippied with a Ray-Gun. It can shoot and punch the player.
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/Bebop.png)
 
 * **Granitor:** Third boss equippied with a flame-thrower. It can burn and punch the player. It also jumps and produces a shake in the ground that paralizes the player.
 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/Granitor.png)
+
 * **Traag:** The first boss of the final stage. It can shoot with a submachine gun and punch the player.
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/Traag.png)
 
 * **Krang:** The second boss of the final stage, appearing after defeating **Traag**. It shoot laser rays from its eyes and can kick the players.
 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/Krang.png)
+
 * **Oroku Saki:** He is the final boss, appearing after deafeating **Krang**. He can make clones of himself and attacks with a sword and lightning bolts from a device.
 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Enemies/OrokuSaki.png)
+
 ## Props, Health & Score
-There are no object that players can pick up and use as weapons. Even so, there are some interactive props around the player that can be used to hit the enemies, such as parking meters and fire hydrants. Furthermore, there can appear some pizza slices through the level. These pizza slices act as healers, giving back the health that has been taken from the player previously. However, that kind of props and health items do not appear until the second stage. 
+There are no object that players can pick up and use as weapons. Even so, there are some interactive props around the player that can be used to hit the enemies, such as parking meters and fire hydrants. Furthermore, there can appear some pizza slices through the level. These pizza boxes act as healers, giving back the health that has been taken from the player previously. However, that kind of props and health items do not appear until the second stage. 
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Props%2C%20Health%20%26%20Score/PizzaBox.png)
+
+_Pizza Box_
 
 To alert players, some enemies can suddenly appear in front of them by breaking doors and elevators. In addition, there are some in-game "events" in order to surprise the player, such as a group of heavy balls falling from stairs and passing through the map. If any of these balls hit the player, he will receive some damage.
 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Props%2C%20Health%20%26%20Score/BreakingDoor.png)
+
+_Purple Soldier breaking a door_
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Props%2C%20Health%20%26%20Score/BallEvent.png)
+
+_Heavy ball falling from stairs event_
+
 Above the remaining health of each player there is the score of each one. This score reflects how many enemies has the player killed.
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/Props%2C%20Health%20%26%20Score/Score.png)
+
+_Remaining Health of P1 (Green Square) & Score of P1 (Red Square)_
 
 # Level Analysis
 The level objective is to save April O'Neil from his house (is getting burned and full of Shredder soldiers). 
