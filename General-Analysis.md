@@ -37,7 +37,7 @@ The first version of Teenage Mutant Ninja Turtles was released for the arcade ma
 
 In these new versions Konami added some new levels, new enemies and two new bosses, like **Tora** and **Shogun**.
 
-Some of these versions for consoles were only for two players (unlike the first version, that was for 4 players). Some other versions were a remastered game for 4 players. These ones were added as a bonus after completing TMNT II: Battle Nexus.
+Some of these versions for consoles were only for two players (unlike the first version, that was for 4 players). Some other were a remastered game for 4 players. These ones were added as a bonus after completing **TMNT II: Battle Nexus**.
 
 # Technical Profile
 TMNT was firstly released as an arcade game, so it had his own machine version on that time. It used a 68000 running at 8 MHz for a CPU, along with a Z80 running at 3.58 MHz. Used 5 different sound chips, they are 1 YM2151 running at 3.58 MHz, an 007232 chip, a uPD7759 at 0.64 MHz, analog sound samples and a custom chip.
