@@ -168,6 +168,14 @@ Talking about the colision layout, colison boxes are located in the bodies of ea
 
 In that level we can find some balls falling from layers at the bottom of the screen, this balls can hit you too, making some sort of interactive entournament and a bit more complexity in the colision layout. 
 
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/LevelMap/LevelMap.png)
+
+_Level Map_
+
+![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/LevelMap/LevelBossFight.png)
+
+_Level Boss Fight Map_
+
 # Controls
 ### In arcade machines, TMNT has the following controls: 
 ![](https://d1phco5nl3d92c.cloudfront.net/2016/06/29171237/Tortugas-Ninja.jpg)
