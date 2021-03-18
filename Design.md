@@ -158,28 +158,10 @@ The player can distguish them by the color of his clothes:
 **Roadkill Rodneys:** This is the strongest little enemy of the level. It has a lot of health and two different atacks, it can shoot with
 a laser gun or it can hit the player with an electric whip, generating paralysis and getting the life of the player down.
 
-
 In the last scene of the level, enemies get a bit stronger and start using different weapons: an orange enemy appears with a
 shotgun and a couple of white enemies are using katanas. Once you beat them, the final boss appears from behind the floor using a perforator. 
 
 In this level ther aren't items or power-ups that help you, so it is pretty difficult to beat all the enemies without losing any life.
-
-![](https://github.com/eriik1212/Effective/blob/main/Design/LevelMap/hitboxboss.png)
--In yellow we find the HitBox of the ninja turtle attack.
-
--The red color represents the HitBox characters.
-
--To mark the boundary of the map we find the color white.
-
-
-Talking about the colision layout, colison boxes are located in the bodies of each character (interactuable ones), also we can see how the player can move his character not only 2 dimensions but it can move it up and down too, making the player feel that is playing to a 3D game. This type of movement makes that the colison box of the characters can have a lot more of positions, generating a more complex colision layout than a simply 2D game. 
-
-![](https://github.com/eriik1212/Effective/blob/main/Design/LevelMap/hitbox.png)
--The red color represents the HitBox characters.
-
--To mark the boundary of the map we find the color white.
-
-In that level we can find some balls falling from layers at the bottom of the screen, this balls can hit you too, making some sort of interactive entournament and a bit more complexity in the colision layout. 
 
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/LevelMap/LevelMap.png)
 
@@ -188,6 +170,26 @@ _Level Map_
 ![](https://raw.githubusercontent.com/eriik1212/Effective/main/Design/LevelMap/LevelBossFight.png)
 
 _Level Boss Fight Map_
+
+## Collision Layout
+
+Talking about the colision layout, colison boxes are located in the bodies of each character (interactuable ones), also we can see how the player can move his character not only 2 dimensions but it can move it up and down too, making the player feel that is playing to a 3D game. This type of movement makes that the colison box of the characters can have a lot more of positions, generating a more complex colision layout than a simply 2D game. 
+
+![](https://github.com/eriik1212/Effective/blob/main/Design/LevelMap/hitboxboss.png)
+
+* In yellow we find the HitBox of the ninja turtle attack.
+
+* The red color represents the characters' HitBox.
+
+* We use the color white to mark the boundary of the map.
+
+In that level we can find some balls falling from layers at the bottom of the screen, this balls can hit you too, making some sort of interactive entournament and a bit more complexity in the colision layout. 
+
+![](https://github.com/eriik1212/Effective/blob/main/Design/LevelMap/hitbox.png)
+
+* The red color represents the characters' HitBox.
+
+* We use the color white to mark the boundary of the map.
 
 # Controls
 ### In arcade machines, TMNT has the following controls: 
