@@ -24,6 +24,20 @@ The enterprise that developed TMNT was Konami. It was founded in 1969 as a jukeb
 
 _Konami's logo_
 
+# Market Positioning & History of Versions
+The first version of Teenage Mutant Ninja Turtles was released for the arcade machines in 1989. Due to the popularity of the game, a year later Konami decided to realease new versions oriented to consoles, for those players who want to play Teenage Mutant Ninja turtles at home. This new versions for consoles were renamed to distinguish the new console version from the old one despite they were the same game with some variations.
+
+| Country| Arcade | Famicom/NES | Home Computers (ZX Spectrum, Amiga, Amstrad CPC, Atari ST, MS-DOS y Commodore 64)| Microsoft Xbox, PlayStation 2, Nintendo GameCube| Xbox 360|
+| ----- | ------ | ----------- | --------------| ----------------| -----|
+| | Teenage Mutant Ninja Turtles | Teenage Mutant Ninja Turtles II: The Arcade Game| Teenage Mutant Hero Turtles: The Coin Op| Teenage Mutant Ninja Turtles II: Battle Nexus| Teenage Mutant Ninja Turtles: 1989 Classic Arcade|
+| **NA**| November 15, 1989| December 1990| | 2004| March 14, 2007|
+| **EU**| 1989 |  November 14, 1991| 1991| 2004| |
+| **AU**| 1989| | | 2004| October 31, 2007|
+| **JP**| 1990| December 7, 1990| | 2004| |
+
+In these new versions Konami added some new levels, new enemies and two new bosses, like **Tora** and **Shogun**.
+
+Some of these versions for consoles were only for two players (unlike the first version, that was for 4 players). Some other versions were a remastered game for 4 players. These ones were added as a bonus after completing TMNT II: Battle Nexus.
 
 # Technical Profile
 TMNT was firstly released as an arcade game, so it had his own machine version on that time. It used a 68000 running at 8 MHz for a CPU, along with a Z80 running at 3.58 MHz. Used 5 different sound chips, they are 1 YM2151 running at 3.58 MHz, an 007232 chip, a uPD7759 at 0.64 MHz, analog sound samples and a custom chip.
